@@ -4,7 +4,7 @@ export default function Home() {
       <header className="relative flex items-center gap-4 border-b border-white/15 pb-6">
         <span aria-hidden="true" className="brand-mark" />
         <p className="text-xs font-bold tracking-[0.16em] uppercase sm:text-sm">
-          Holbrook Truck Repairs
+          Holbrook Truck Repairs LLC.
         </p>
       </header>
 
