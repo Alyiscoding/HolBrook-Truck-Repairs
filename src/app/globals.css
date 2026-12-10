@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-signal: #ffbf47;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #141615;
+  background-image: radial-gradient(ellipse at 90% 60%, #302a20, transparent 65%);
+  color: #fbf8f1;
+  font-family: var(--font-sans);
+}
+
+.brand-mark {
+  width: 2.125rem;
+  height: 1.25rem;
+  flex: none;
+  background: repeating-linear-gradient(
+    120deg,
+    var(--color-signal) 0 5px,
+    transparent 5px 9px
+  );
+}
