@@ -22,3 +22,8 @@ body {
     transparent 5px 9px
   );
 }
+
+/* Netlify injects this iframe into public deployments. */
+iframe#nl-badge-frame {
+  display: none;
+}
