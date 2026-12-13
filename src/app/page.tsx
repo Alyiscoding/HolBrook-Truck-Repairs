@@ -26,3 +26,7 @@ export default function Home() {
     </main>
   );
 }
+
+
+// we have to make one more page for our team section in the stitch design
+// and that page will be accessible through our home page and   
