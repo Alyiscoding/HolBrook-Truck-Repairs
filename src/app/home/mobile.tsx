@@ -5,7 +5,7 @@ import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "./menu";
 
 export function MobileHome() {
   return (
-    <div className="min-h-screen flex-col bg-surface text-on-surface font-body flex md:hidden pb-20" data-home-layout="mobile">
+    <div className="min-h-screen flex-col bg-surface text-on-surface font-body flex md:hidden" data-home-layout="mobile">
       <HomeMenu className="sticky top-0 z-40 w-full" id="mobile-nav-drawer">
         <div className="bg-surface-dark text-on-surface-dark border-b border-outline-dark text-center">
           <div className="flex items-center justify-center gap-1.5 bg-accent text-on-accent px-2 py-1.5 text-label-sm tracking-normal whitespace-nowrap">
@@ -269,7 +269,7 @@ export function MobileHome() {
           </div>
         </section>
       </main>
-      <footer className="bg-surface-dark text-on-surface-dark border-t border-outline-dark px-4 pt-10 pb-24 flex flex-col gap-6">
+      <footer className="bg-surface-dark text-on-surface-dark border-t border-outline-dark px-4 pt-10 pb-8 flex flex-col gap-6">
         <div className="flex flex-col gap-3">
           <div className="bg-surface rounded-sm p-2 inline-flex w-fit">
             <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-9 w-auto object-contain" />
@@ -313,7 +313,7 @@ export function MobileHome() {
           </div>
         </div>
       </footer>
-      <div className="fixed bottom-0 inset-x-0 z-50 bg-surface-dark border-t border-outline-dark px-4 py-3 grid grid-cols-2 gap-3">
+      <div className="sticky bottom-0 z-50 grid shrink-0 grid-cols-2 gap-3 border-t border-outline-dark bg-surface-dark px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
         <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent py-3 rounded font-body text-label-lg">
           <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
           <span>Call Now</span>
