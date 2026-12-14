@@ -1,0 +1,166 @@
+{
+  "service-major-repair": {
+    "desktop": {
+      "breadcrumb": "Major & Minor Truck & Trailer Repair",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "In-bay mechanical repair for commercial semi-trucks and heavy-duty trailers near Interstate-40, Exit#285 in Holbrook, Arizona.",
+      "overview": "When a commercial tractor or trailer develops a mechanical issue along I-40, getting a clear assessment and dependable bay repair matters. Holbrook Truck Repair Inc handles both major mechanical jobs and minor component repairs for owner-operators and commercial fleets.",
+      "tasksHeading": "Typical Tasks & Mechanical Scope",
+      "tasks": [
+        "Heavy-duty tractor mechanical inspections",
+        "Commercial trailer structural & hardware repairs",
+        "Driveline, axle, and mounting hardware work",
+        "Minor component replacements & adjustments"
+      ]
+    },
+    "tablet": {
+      "breadcrumb": "Major & Minor Truck & Trailer Repair",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "In-bay mechanical repair for commercial semi-trucks and heavy-duty trailers near Interstate-40, Exit#285 in Holbrook, Arizona.",
+      "overview": "When a commercial tractor or trailer develops a mechanical issue along I-40, getting a clear assessment and dependable bay repair matters. Holbrook Truck Repair Inc handles both major mechanical jobs and minor component repairs for owner-operators and commercial fleets.",
+      "tasksHeading": "Typical Tasks & Mechanical Scope",
+      "tasks": [
+        "Heavy-duty tractor mechanical inspections",
+        "Commercial trailer structural & hardware repairs",
+        "Driveline, axle, and mounting hardware work",
+        "Minor component replacements & adjustments"
+      ]
+    },
+    "mobile": {
+      "breadcrumb": "Truck & Trailer Repair",
+      "badge": "",
+      "intro": "In-bay mechanical repair for commercial semi-trucks and heavy-duty trailers near Interstate-40, Exit#285 in Holbrook, AZ.",
+      "overview": "Holbrook Truck Repair Inc handles both major mechanical jobs and minor component repairs for owner-operators and commercial fleets traveling I-40.",
+      "tasksHeading": "Typical Tasks & Scope",
+      "tasks": [
+        "Heavy-duty tractor mechanical inspections",
+        "Commercial trailer structural & hardware repairs",
+        "Driveline, axle & mounting hardware work",
+        "Minor component replacements & adjustments"
+      ]
+    }
+  },
+  "service-light-mech": {
+    "desktop": {
+      "breadcrumb": "Light Mechanical & Batteries",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Fast-turnaround battery testing, starting and charging system service, and light mechanical repairs for commercial trucks near Interstate-40, Exit#285.",
+      "overview": "Dead batteries, failing alternators, and minor mechanical issues can keep a truck parked at a rest stop or weigh station. Holbrook Truck Repair Inc provides practical light mechanical work and heavy-duty battery service so drivers and fleet operators can get back on Interstate 40 safely.",
+      "tasksHeading": "Typical Tasks & Mechanical Scope",
+      "tasks": [
+        "Commercial battery testing & replacement",
+        "Alternator & starter inspection / swap",
+        "Tractor & trailer lighting & wiring fixes",
+        "Belts, hoses, clamps & minor hardware"
+      ]
+    },
+    "tablet": {
+      "breadcrumb": "Light Mechanical & Batteries",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Fast-turnaround battery testing, starting and charging system service, and light mechanical repairs for commercial trucks near Interstate-40, Exit#285.",
+      "overview": "Dead batteries, failing alternators, and minor mechanical issues can keep a truck parked at a rest stop or weigh station. Holbrook Truck Repair Inc provides practical light mechanical work and heavy-duty battery service so drivers and fleet operators can get back on Interstate 40 safely.",
+      "tasksHeading": "Typical Tasks & Mechanical Scope",
+      "tasks": [
+        "Commercial battery testing & replacement",
+        "Alternator & starter inspection / swap",
+        "Tractor & trailer lighting & wiring fixes",
+        "Belts, hoses, clamps & minor hardware"
+      ]
+    },
+    "mobile": {
+      "breadcrumb": "Light Mechanical & Batteries",
+      "badge": "",
+      "intro": "Battery testing, starting and charging service, and light mechanical repairs near Interstate-40, Exit#285 in Holbrook, AZ.",
+      "overview": "Holbrook Truck Repair Inc handles battery replacements, charging checks, and minor mechanical fixes so commercial drivers can get back on I-40 without delay.",
+      "tasksHeading": "Typical Tasks & Scope",
+      "tasks": [
+        "Commercial battery testing & replacement",
+        "Alternator & starter inspection / swap",
+        "Tractor & trailer lighting & wiring fixes",
+        "Belts, hoses, clamps & minor hardware"
+      ]
+    }
+  },
+  "service-oil-pm": {
+    "desktop": {
+      "breadcrumb": "Commercial Truck Oil & PM Services",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Routine diesel oil changes, filter service, lubrication, and preventive maintenance inspections right off Interstate-40, Exit#285.",
+      "overview": "Consistent preventive maintenance keeps high-mileage tractors and trailers reliable across long-haul desert routes. Holbrook Truck Repair Inc performs commercial oil changes, filter replacements, chassis greasing, and routine PM checks seven days a week.",
+      "tasksHeading": "Typical Tasks & PM Scope",
+      "tasks": [
+        "Heavy-duty diesel engine oil & filter changes",
+        "Fuel, air & cabin filter replacements",
+        "Chassis, driveline & fifth-wheel lubrication",
+        "Fluid level checks & visual PM inspection"
+      ]
+    },
+    "tablet": {
+      "breadcrumb": "Commercial Truck Oil & PM Services",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Routine diesel oil changes, filter service, lubrication, and preventive maintenance inspections right off Interstate-40, Exit#285.",
+      "overview": "Consistent preventive maintenance keeps high-mileage tractors and trailers reliable across long-haul desert routes. Holbrook Truck Repair Inc performs commercial oil changes, filter replacements, chassis greasing, and routine PM checks seven days a week.",
+      "tasksHeading": "Typical Tasks & PM Scope",
+      "tasks": [
+        "Heavy-duty diesel engine oil & filter changes",
+        "Fuel, air & cabin filter replacements",
+        "Chassis, driveline & fifth-wheel lubrication",
+        "Fluid level checks & visual PM inspection"
+      ]
+    },
+    "mobile": {
+      "breadcrumb": "Oil & PM Services",
+      "badge": "",
+      "intro": "Diesel oil changes, filter replacements, chassis lubrication, and PM checks near Interstate-40, Exit#285 in Holbrook, AZ.",
+      "overview": "Holbrook Truck Repair Inc performs commercial diesel oil changes, filter swaps, chassis greasing, and preventive maintenance inspections seven days a week.",
+      "tasksHeading": "Typical Tasks & Scope",
+      "tasks": [
+        "Heavy-duty diesel engine oil & filter changes",
+        "Fuel, air & cabin filter replacements",
+        "Chassis, driveline & fifth-wheel lubrication",
+        "Fluid level checks & visual PM inspection"
+      ]
+    }
+  },
+  "service-tires": {
+    "desktop": {
+      "breadcrumb": "New & Used Tires",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Commercial steer, drive, and trailer tire service—including new and used tire options, mounting, and flat repair near Interstate-40, Exit#285.",
+      "overview": "A blown tire or slow leak can stop a load cold on Interstate 40. Holbrook Truck Repair Inc offers both new and used commercial truck tires, mounting, and flat repairs at our Holbrook shop. Call ahead to confirm current tire sizes in stock for your tractor or trailer.",
+      "tasksHeading": "Typical Tasks & Tire Scope",
+      "tasks": [
+        "New & used commercial steer, drive & trailer tires",
+        "Commercial tire mounting & dismounting",
+        "Flat tire repair & valve stem service",
+        "Tire rotation & wheel torque checks"
+      ]
+    },
+    "tablet": {
+      "breadcrumb": "New & Used Tires",
+      "badge": "CORE SHOP SERVICE • HOLBROOK, AZ",
+      "intro": "Commercial steer, drive, and trailer tire service—including new and used tire options, mounting, and flat repair near Interstate-40, Exit#285.",
+      "overview": "A blown tire or slow leak can stop a load cold on Interstate 40. Holbrook Truck Repair Inc offers both new and used commercial truck tires, mounting, and flat repairs at our Holbrook shop. Call ahead to confirm current tire sizes in stock for your tractor or trailer.",
+      "tasksHeading": "Typical Tasks & Tire Scope",
+      "tasks": [
+        "New & used commercial steer, drive & trailer tires",
+        "Commercial tire mounting & dismounting",
+        "Flat tire repair & valve stem service",
+        "Tire rotation & wheel torque checks"
+      ]
+    },
+    "mobile": {
+      "breadcrumb": "New & Used Tires",
+      "badge": "",
+      "intro": "New and used commercial steer, drive, and trailer tires, mounting, and flat repair near Interstate-40, Exit#285 in Holbrook, AZ.",
+      "overview": "Holbrook Truck Repair Inc offers new and used commercial truck tires, mounting, and flat repairs at our Holbrook shop. Call ahead to confirm current sizes in stock.",
+      "tasksHeading": "Typical Tasks & Scope",
+      "tasks": [
+        "New & used commercial steer, drive & trailer tires",
+        "Commercial tire mounting & dismounting",
+        "Flat tire repair & valve stem service",
+        "Tire rotation & wheel torque checks"
+      ]
+    }
+  }
+}
