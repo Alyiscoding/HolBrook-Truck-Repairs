@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { serviceLinks } from "../services/service-links";
 import { ReviewsSection } from "./reviews";
 import { HomeImage, ShopMap, shopDirections } from "./shared";
 
@@ -37,12 +38,12 @@ export function DesktopHome() {
               <a href="#top" className="font-body text-label-lg text-primary border-b-2 border-accent pb-0.5">
                 <span>Home</span>
               </a>
-              <a href="#desktop-services" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              <Link href="/services" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>Services</span>
-              </a>
-              <a href="#desktop-roadside" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              </Link>
+              <Link href={serviceLinks["service-roadside"]} className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>Roadside Assistance</span>
-              </a>
+              </Link>
               <a href="#desktop-about" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>About Us</span>
               </a>
@@ -82,9 +83,9 @@ export function DesktopHome() {
                   <span className="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
                   <span>Call Now</span>
                 </a>
-                <a href="#desktop-services" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark hover:border-on-surface-dark px-7 py-3.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <Link href="/services" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark hover:border-on-surface-dark px-7 py-3.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                   <span>Explore Our Services</span>
-                </a>
+                </Link>
               </div>
             </div>
             <div className="col-span-4 bg-surface-dark-elevated border border-outline-dark rounded-md p-6 flex flex-col gap-4">
@@ -184,10 +185,10 @@ export function DesktopHome() {
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
-                  <a href="#desktop-location-contact" className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
+                  <Link href={serviceLinks["service-major-repair"]} className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1.5 font-body text-label-md text-on-surface-muted hover:text-on-surface">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -205,10 +206,10 @@ export function DesktopHome() {
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
-                  <a href="#desktop-location-contact" className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
+                  <Link href={serviceLinks["service-light-mech"]} className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1.5 font-body text-label-md text-on-surface-muted hover:text-on-surface">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -226,10 +227,10 @@ export function DesktopHome() {
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
-                  <a href="#desktop-roadside" className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
+                  <Link href={serviceLinks["service-roadside"]} className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1.5 font-body text-label-md text-on-surface-muted hover:text-on-surface">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -247,10 +248,10 @@ export function DesktopHome() {
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
-                  <a href="#desktop-location-contact" className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
+                  <Link href={serviceLinks["service-oil-pm"]} className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1.5 font-body text-label-md text-on-surface-muted hover:text-on-surface">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -268,10 +269,10 @@ export function DesktopHome() {
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
-                  <a href="#desktop-location-contact" className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
+                  <Link href={serviceLinks["service-tires"]} className="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:text-primary transition-colors">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1.5 font-body text-label-md text-on-surface-muted hover:text-on-surface">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -519,10 +520,10 @@ export function DesktopHome() {
                 <a href="#top" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Home</a>
               </li>
               <li>
-                <a href="#desktop-services" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Services</a>
+                <Link href="/services" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Services</Link>
               </li>
               <li>
-                <a href="#desktop-roadside" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Roadside Assistance</a>
+                <Link href={serviceLinks["service-roadside"]} className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Roadside Assistance</Link>
               </li>
               <li>
                 <a href="#desktop-about" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">About Us</a>
@@ -545,7 +546,7 @@ export function DesktopHome() {
                 <a href="#desktop-services" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Light Mechanical &amp; Batteries</a>
               </li>
               <li>
-                <a href="#desktop-roadside" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Emergency Roadside Assistance</a>
+                <Link href={serviceLinks["service-roadside"]} className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Emergency Roadside Assistance</Link>
               </li>
               <li>
                 <a href="#desktop-services" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Commercial Truck Oil &amp; PM Services</a>

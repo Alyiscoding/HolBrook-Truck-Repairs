@@ -1,0 +1,137 @@
+{
+  "desktop": {
+    "intro": "Stranded near Holbrook or Interstate-40, Exit#285? Call our dispatch line directly—phone calls are the fastest way to confirm availability and receive dispatch instructions.",
+    "note": "Primary emergency contact method. Please have your highway direction and mile marker ready before calling.",
+    "capabilitiesHeading": "What We Support on the Road",
+    "capabilities": [
+      {
+        "title": "Roadside Tire Assistance",
+        "description": "Support for commercial steer, drive, and trailer tire blowouts or flats with new and used tire options subject to stock."
+      },
+      {
+        "title": "Light Mechanical & Batteries",
+        "description": "Jump-starts, commercial battery replacements, minor electrical checks, and on-site troubleshooting for no-start breakdowns."
+      },
+      {
+        "title": "Breakdown Support",
+        "description": "Practical roadside mechanical triage to get your rig moving safely or coordinate repair at our Holbrook facility."
+      }
+    ],
+    "stepsHeading": "Four Steps to Dispatch Support",
+    "steps": [
+      {
+        "title": "Call the dispatch team.",
+        "description": "Dial +1 (928) 985-0287 directly—phone calls are prioritized for active roadside breakdowns."
+      },
+      {
+        "title": "Share your location and vehicle details.",
+        "description": "Give your highway direction, nearest mile marker or exit, and tractor/trailer type."
+      },
+      {
+        "title": "Explain the mechanical issue.",
+        "description": "Describe what failed—tire position, no-start, air leak, or mechanical symptom."
+      },
+      {
+        "title": "Receive service availability and dispatch instructions.",
+        "description": "Our team will confirm current availability and clear next steps on the call."
+      }
+    ],
+    "readyHeading": "Information to Have Ready",
+    "ready": [
+      "Highway Direction: Eastbound or Westbound on I-40 (or nearby US/AZ route).",
+      "Nearest Mile Marker or Exit: Exact milepost or exit number near Holbrook (Interstate-40, Exit#285).",
+      "Truck or Trailer Type: Semi-tractor make/year, trailer type, and tire size if applicable.",
+      "Breakdown Details: Clear description of the issue and whether you are safely off the travel lane."
+    ]
+  },
+  "tablet": {
+    "intro": "Stranded near Holbrook or Interstate-40, Exit#285? Call our dispatch line directly—phone calls are the fastest way to confirm availability and receive dispatch instructions.",
+    "note": "",
+    "capabilitiesHeading": "What We Support on the Road",
+    "capabilities": [
+      {
+        "title": "Roadside Tire Assistance",
+        "description": "Support for steer, drive, and trailer blowouts or flats with new and used tire options subject to stock."
+      },
+      {
+        "title": "Light Mechanical & Batteries",
+        "description": "Jump-starts, commercial battery replacements, minor electrical checks, and no-start troubleshooting."
+      },
+      {
+        "title": "Breakdown Support",
+        "description": "Practical roadside mechanical triage to get your rig moving safely or coordinate repair at our Holbrook shop."
+      }
+    ],
+    "stepsHeading": "Four Steps to Dispatch Support",
+    "steps": [
+      {
+        "title": "Call the dispatch team.",
+        "description": "Dial +1 (928) 985-0287 directly—phone calls are prioritized for active roadside breakdowns."
+      },
+      {
+        "title": "Share your location and vehicle details.",
+        "description": "Give your highway direction, nearest mile marker or exit, and tractor/trailer type."
+      },
+      {
+        "title": "Explain the mechanical issue.",
+        "description": "Describe what failed—tire position, no-start, air leak, or mechanical symptom."
+      },
+      {
+        "title": "Receive availability & dispatch instructions.",
+        "description": "Our team will confirm current availability and clear next steps on the call."
+      }
+    ],
+    "readyHeading": "Information to Have Ready",
+    "ready": [
+      "Highway Direction: Eastbound or Westbound on I-40.",
+      "Mile Marker / Exit: Nearest milepost near Interstate-40, Exit#285.",
+      "Truck / Trailer Type: Tractor make/year & tire size.",
+      "Breakdown Details: Issue & whether safely off the lane."
+    ]
+  },
+  "mobile": {
+    "intro": "Phone calls are the fastest way to confirm availability and dispatch instructions near Holbrook and Interstate-40, Exit#285.",
+    "note": "",
+    "capabilitiesHeading": "Roadside Capabilities",
+    "capabilities": [
+      {
+        "title": "Roadside Tire Assistance",
+        "description": "Steer, drive, and trailer tire support (new & used stock varies)."
+      },
+      {
+        "title": "Light Mechanical & Batteries",
+        "description": "Jump-starts, battery swaps, and minor electrical checks."
+      },
+      {
+        "title": "Breakdown Support",
+        "description": "Practical mechanical triage on the road or in our Holbrook bays."
+      }
+    ],
+    "stepsHeading": "How It Works",
+    "steps": [
+      {
+        "title": "Call the dispatch team at +1 (928) 985-0287.",
+        "description": ""
+      },
+      {
+        "title": "Share your location and vehicle details.",
+        "description": ""
+      },
+      {
+        "title": "Explain the mechanical issue.",
+        "description": ""
+      },
+      {
+        "title": "Receive service availability and dispatch instructions.",
+        "description": ""
+      }
+    ],
+    "readyHeading": "Have This Ready When Calling",
+    "ready": [
+      "Highway Direction: I-40 Eastbound or Westbound",
+      "Nearest Mile Marker or Exit: Interstate-40, Exit#285 / milepost",
+      "Truck or Trailer Type: Tractor, trailer, and tire size",
+      "Breakdown Details: Symptom & shoulder safety status"
+    ]
+  }
+}

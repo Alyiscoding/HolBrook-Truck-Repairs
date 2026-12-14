@@ -1,0 +1,227 @@
+[
+  {
+    "id": "service-major-repair",
+    "title": "Major & Minor Truck & Trailer Repair",
+    "badge": "CORE SERVICE 01",
+    "taskHeading": "Typical Repair & Maintenance Tasks",
+    "phone": "tel:+19289850287",
+    "imageAlt": "Technician inspecting a semi-truck and trailer in a repair bay",
+    "desktop": {
+      "availability": "In-Bay Service • Mon–Sun",
+      "description": "Dependable in-bay mechanical repairs for Class 8 tractors and commercial trailers. We focus on identifying the root mechanical issue clearly so drivers and fleet managers can make informed repair decisions.",
+      "tasks": [
+        "Tractor mechanical inspections & repairs",
+        "Commercial trailer structural & hardware work",
+        "Driveline, axle, and component replacements",
+        "General mechanical troubleshooting"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "tablet": {
+      "availability": "In-Bay • Mon–Sun",
+      "description": "Dependable in-bay mechanical repairs for Class 8 tractors and commercial trailers, focused on clear root-cause assessment.",
+      "tasks": [
+        "Tractor mechanical inspections & repairs",
+        "Commercial trailer structural & hardware work",
+        "Driveline, axle & component replacements"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "mobile": {
+      "availability": "In-Bay",
+      "description": "Dependable in-bay mechanical repairs for Class 8 tractors and commercial trailers in Holbrook, AZ.",
+      "tasks": [
+        "Tractor mechanical inspections & repairs",
+        "Commercial trailer structural & hardware work",
+        "Driveline, axle & component replacements"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    }
+  },
+  {
+    "id": "service-light-mech",
+    "title": "Light Mechanical & Batteries",
+    "badge": "CORE SERVICE 02",
+    "taskHeading": "Typical Repair & Maintenance Tasks",
+    "phone": "tel:+19289850287",
+    "imageAlt": "Technician testing batteries in a commercial truck",
+    "desktop": {
+      "availability": "Shop & Bay Service",
+      "description": "Quick-turnaround light mechanical repairs and heavy-duty commercial battery service to resolve no-start conditions, charging issues, and minor component failures without unnecessary delays.",
+      "tasks": [
+        "Heavy-duty commercial battery testing & replacement",
+        "Battery cable, terminal & starter checks",
+        "Alternator & charging system inspection",
+        "Belts, hoses, lighting & minor mechanical fixes"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "tablet": {
+      "availability": "Shop & Bay",
+      "description": "Quick-turnaround light mechanical repairs and heavy-duty commercial battery service for no-start and charging issues.",
+      "tasks": [
+        "Commercial battery testing & replacement",
+        "Alternator, starter & cable checks",
+        "Belts, hoses, lighting & minor fixes"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "mobile": {
+      "availability": "Shop Bay",
+      "description": "Fast turnaround on light mechanical repairs, commercial battery replacements, and charging checks.",
+      "tasks": [
+        "Commercial battery testing & replacement",
+        "Battery cables, terminals & starter checks",
+        "Belts, hoses & minor mechanical fixes"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    }
+  },
+  {
+    "id": "service-roadside",
+    "title": "Emergency Roadside Assistance",
+    "badge": "CORE SERVICE 03",
+    "taskHeading": "Typical Roadside Support Tasks",
+    "phone": "tel:+19289850287",
+    "imageAlt": "Service truck assisting a semi-truck on a desert highway shoulder",
+    "desktop": {
+      "availability": "Advertised 24/7 Dispatch",
+      "description": "Advertised 24/7 roadside breakdown support for commercial trucks and trailers stranded along Interstate 40 near Exit 285 and surrounding Holbrook routes. Call directly to confirm availability and dispatch instructions.",
+      "tasks": [
+        "Roadside tire & wheel breakdown support",
+        "Jump-starts & roadside battery replacement",
+        "On-highway minor mechanical troubleshooting",
+        "Direct phone dispatch along I-40 corridor"
+      ],
+      "callLabel": "Call Dispatch Now",
+      "action": "Roadside Details",
+      "actionHref": "#roadside"
+    },
+    "tablet": {
+      "availability": "Advertised 24/7",
+      "description": "Advertised 24/7 roadside breakdown support along I-40 near Exit 285. Call directly to confirm availability and dispatch instructions.",
+      "tasks": [
+        "Roadside tire & wheel breakdown support",
+        "Jump-starts & roadside battery replacement",
+        "Direct phone dispatch along I-40 corridor"
+      ],
+      "callLabel": "Call Dispatch Now",
+      "action": "Roadside Details",
+      "actionHref": "#roadside"
+    },
+    "mobile": {
+      "availability": "24/7 Dispatch",
+      "description": "Advertised 24/7 roadside breakdown support near I-40 Exit 285. Call directly for dispatch availability.",
+      "tasks": [
+        "Roadside tire & wheel breakdown support",
+        "Jump-starts & roadside battery service",
+        "On-highway minor mechanical troubleshooting"
+      ],
+      "callLabel": "Call Dispatch",
+      "action": "Roadside Info",
+      "actionHref": "#roadside"
+    }
+  },
+  {
+    "id": "service-oil-pm",
+    "title": "Commercial Truck Oil & PM Services",
+    "badge": "CORE SERVICE 04",
+    "taskHeading": "Typical Repair & Maintenance Tasks",
+    "phone": "tel:+19289850287",
+    "imageAlt": "Technician replacing an oil filter on a heavy-duty diesel engine",
+    "desktop": {
+      "availability": "Walk-In • FCFS",
+      "description": "Routine preventative maintenance and commercial diesel oil changes designed to protect engine longevity and catch wear items before they cause highway downtime.",
+      "tasks": [
+        "Heavy-duty diesel engine oil changes",
+        "Oil, fuel & air filter replacements",
+        "Chassis lubrication & fluid top-offs",
+        "Visual undercarriage & safety checks"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "tablet": {
+      "availability": "Walk-In • FCFS",
+      "description": "Routine preventative maintenance and commercial diesel oil changes to protect engine longevity and prevent highway downtime.",
+      "tasks": [
+        "Heavy-duty diesel engine oil changes",
+        "Oil, fuel & air filter replacements",
+        "Chassis lubrication & visual safety checks"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "mobile": {
+      "availability": "PM Service",
+      "description": "Routine preventative maintenance and diesel oil changes to protect engine longevity and reduce downtime.",
+      "tasks": [
+        "Heavy-duty diesel engine oil changes",
+        "Oil, fuel & air filter replacements",
+        "Chassis lubrication & fluid top-offs"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    }
+  },
+  {
+    "id": "service-tires",
+    "title": "New & Used Tires",
+    "badge": "CORE SERVICE 05",
+    "taskHeading": "Typical Tire Service Tasks",
+    "phone": "tel:+19289850287",
+    "imageAlt": "Commercial truck tires stacked in a service bay",
+    "desktop": {
+      "availability": "Steer • Drive • Trailer",
+      "description": "Commercial semi-truck and trailer tire sales and service. We carry new and used tire options for steer, drive, and trailer positions—call ahead to check current inventory and sizing.",
+      "tasks": [
+        "New & used commercial truck tire sales",
+        "Tire mounting, dismounting & rotation",
+        "Flat repair & valve stem replacement",
+        "Steer, drive & trailer tire inspections"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "tablet": {
+      "availability": "Steer • Drive • Trailer",
+      "description": "New and used commercial tire options for steer, drive, and trailer positions—call ahead to confirm current inventory and sizing.",
+      "tasks": [
+        "New & used commercial truck tire sales",
+        "Tire mounting, dismounting & rotation",
+        "Flat repair & valve stem replacement"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    },
+    "mobile": {
+      "availability": "Tires",
+      "description": "Commercial steer, drive, and trailer tires — new and used inventory — with mounting and tire service.",
+      "tasks": [
+        "New & used commercial truck tire sales",
+        "Tire mounting, dismounting & rotation",
+        "Flat repair & valve stem replacement"
+      ],
+      "callLabel": "Call Now",
+      "action": "Request Service",
+      "actionHref": "#contact"
+    }
+  }
+]

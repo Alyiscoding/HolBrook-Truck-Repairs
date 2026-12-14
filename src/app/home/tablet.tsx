@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { serviceLinks } from "../services/service-links";
 import { ReviewsSection } from "./reviews";
 import { HomeImage, ShopMap, shopDirections } from "./shared";
 import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "./menu";
@@ -31,8 +32,8 @@ export function TabletHome() {
         </div>
         <HomeMenuDrawer aria-label="Tablet navigation" className="bg-surface border-b border-outline px-6 py-4 grid-cols-3 gap-2">
           <a href="#top" className="py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary">Home</a>
-          <a href="#tablet-services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Services</a>
-          <a href="#tablet-roadside" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Roadside Assistance</a>
+          <Link href="/services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Services</Link>
+          <Link href={serviceLinks["service-roadside"]} className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Roadside Assistance</Link>
           <a href="#tablet-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</a>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" prefetch={false}>Our Team</Link>
           <a href="#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</a>
@@ -60,9 +61,9 @@ export function TabletHome() {
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                   <span>Call Now</span>
                 </a>
-                <a href="#tablet-services" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark hover:border-on-surface-dark px-6 py-3 rounded font-body text-label-lg transition-colors">
+                <Link href="/services" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark hover:border-on-surface-dark px-6 py-3 rounded font-body text-label-lg transition-colors">
                   <span>Explore Our Services</span>
-                </a>
+                </Link>
               </div>
             </div>
             <div className="bg-surface-dark-elevated border border-outline-dark rounded-md p-5 grid grid-cols-3 gap-4 items-center">
@@ -150,10 +151,10 @@ export function TabletHome() {
                 </div>
               </div>
               <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
-                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                <Link href={serviceLinks["service-major-repair"]} className="inline-flex items-center gap-1 font-body text-label-md text-primary">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
                 <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                   <span>Call Now</span>
@@ -169,10 +170,10 @@ export function TabletHome() {
                 </div>
               </div>
               <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
-                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                <Link href={serviceLinks["service-light-mech"]} className="inline-flex items-center gap-1 font-body text-label-md text-primary">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
                 <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                   <span>Call Now</span>
@@ -188,10 +189,10 @@ export function TabletHome() {
                 </div>
               </div>
               <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
-                <a href="#tablet-roadside" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                <Link href={serviceLinks["service-roadside"]} className="inline-flex items-center gap-1 font-body text-label-md text-primary">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
                 <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                   <span>Call Now</span>
@@ -207,10 +208,10 @@ export function TabletHome() {
                 </div>
               </div>
               <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
-                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                <Link href={serviceLinks["service-oil-pm"]} className="inline-flex items-center gap-1 font-body text-label-md text-primary">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
                 <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                   <span>Call Now</span>
@@ -225,10 +226,10 @@ export function TabletHome() {
                   <p className="font-body text-body-sm text-on-surface-muted">Commercial steer, drive, and trailer tire options — new and used inventory — with mounting and tire service.</p>
                 </div>
                 <div className="pt-3 flex items-center justify-between border-t border-outline">
-                  <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                  <Link href={serviceLinks["service-tires"]} className="inline-flex items-center gap-1 font-body text-label-md text-primary">
                     <span>Learn More</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                  </a>
+                  </Link>
                   <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
                     <span>Call Now</span>
@@ -420,8 +421,8 @@ export function TabletHome() {
           <div className="flex flex-col gap-2 text-body-sm text-on-dark-muted">
             <span className="font-body text-label-md text-on-surface-dark uppercase">Quick Links</span>
             <a href="#top">Home</a>
-            <a href="#tablet-services">Services</a>
-            <a href="#tablet-roadside">Roadside Assistance</a>
+            <Link href="/services">Services</Link>
+            <Link href={serviceLinks["service-roadside"]}>Roadside Assistance</Link>
             <a href="#tablet-about">About Us</a>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <a href="#tablet-location-contact">Contact</a>

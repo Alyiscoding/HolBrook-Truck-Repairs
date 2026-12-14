@@ -1,21 +1,15 @@
 import Link from "next/link";
+import { serviceLinks } from "../services/service-links";
 import { ReviewsSection } from "./reviews";
-import { HomeImage, ShopMap, shopDirections } from "./shared";
+import { HomeImage, ShopMap } from "./shared";
+import { MobileActionBar, MobileDispatchStrip } from "./mobile-chrome";
 import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "./menu";
 
 export function MobileHome() {
   return (
     <div className="min-h-screen flex-col bg-surface text-on-surface font-body flex md:hidden" data-home-layout="mobile">
       <HomeMenu className="sticky top-0 z-40 w-full" id="mobile-nav-drawer">
-        <div className="bg-surface-dark text-on-surface-dark border-b border-outline-dark text-center">
-          <div className="flex items-center justify-center gap-1.5 bg-accent text-on-accent px-2 py-1.5 text-label-sm tracking-normal whitespace-nowrap">
-            <span className="size-1.5 shrink-0 rounded-full bg-on-accent" aria-hidden="true"></span>
-            <span>24/7 Roadside • Interstate-40, Exit#285</span>
-          </div>
-          <a href="tel:+19289850287" className="flex min-h-8 items-center justify-center px-3 font-mono text-label-sm tabular-nums whitespace-nowrap hover:text-on-dark-muted">
-            +1 (928) 985-0287
-          </a>
-        </div>
+        <MobileDispatchStrip />
         <div className="bg-surface border-b border-outline px-4 py-2.5 flex items-center justify-between gap-3">
           <a href="#top" className="flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
             <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-10 w-auto object-contain" />
@@ -24,8 +18,8 @@ export function MobileHome() {
         </div>
         <HomeMenuDrawer aria-label="Mobile navigation" className="bg-surface border-b border-outline px-4 py-4 flex-col gap-2">
           <a href="#top" className="py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary">Home</a>
-          <a href="#mobile-services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Services</a>
-          <a href="#mobile-roadside" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Roadside Assistance</a>
+          <Link href="/services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Services</Link>
+          <Link href={serviceLinks["service-roadside"]} className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Roadside Assistance</Link>
           <a href="#mobile-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">About Us</a>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary" prefetch={false}>Our Team</Link>
           <a href="#mobile-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Contact</a>
@@ -50,9 +44,9 @@ export function MobileHome() {
                 <span className="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
                 <span>Call Now: (928) 985-0287</span>
               </a>
-              <a href="#mobile-services" className="w-full inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark px-5 py-3 rounded font-body text-label-lg transition-colors">
+              <Link href="/services" className="w-full inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark px-5 py-3 rounded font-body text-label-lg transition-colors">
                 <span>Explore Our Services</span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -109,10 +103,10 @@ export function MobileHome() {
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Major &amp; Minor Truck &amp; Trailer Repair</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Comprehensive mechanical repairs for heavy-duty tractors and commercial trailers.</p>
-                <a href="#mobile-location-contact" className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
+                <Link href={serviceLinks["service-major-repair"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
@@ -120,10 +114,10 @@ export function MobileHome() {
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Light Mechanical &amp; Batteries</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Commercial battery replacements, starting/charging checks, and light mechanical fixes.</p>
-                <a href="#mobile-location-contact" className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
+                <Link href={serviceLinks["service-light-mech"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
@@ -131,10 +125,10 @@ export function MobileHome() {
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers near Interstate-40, Exit#285.</p>
-                <a href="#mobile-roadside" className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
+                <Link href={serviceLinks["service-roadside"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
@@ -142,10 +136,10 @@ export function MobileHome() {
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Commercial Truck Oil &amp; PM Services</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Routine oil changes, filter replacements, and preventative maintenance.</p>
-                <a href="#mobile-location-contact" className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
+                <Link href={serviceLinks["service-oil-pm"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
@@ -153,10 +147,10 @@ export function MobileHome() {
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">New &amp; Used Tires</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Commercial steer, drive, and trailer tires — new and used inventory.</p>
-                <a href="#mobile-location-contact" className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
+                <Link href={serviceLinks["service-tires"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </article>
           </div>
@@ -286,8 +280,8 @@ export function MobileHome() {
           <div className="flex flex-col gap-2">
             <span className="font-body text-label-md text-on-surface-dark uppercase">Quick Links</span>
             <a href="#top">Home</a>
-            <a href="#mobile-services">Services</a>
-            <a href="#mobile-roadside">Roadside</a>
+            <Link href="/services">Services</Link>
+            <Link href={serviceLinks["service-roadside"]}>Roadside</Link>
             <a href="#mobile-about">About Us</a>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <a href="#mobile-location-contact">Contact</a>
@@ -313,16 +307,7 @@ export function MobileHome() {
           </div>
         </div>
       </footer>
-      <div className="sticky bottom-0 z-50 grid shrink-0 grid-cols-2 gap-3 border-t border-outline-dark bg-surface-dark px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
-        <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent py-3 rounded font-body text-label-lg">
-          <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
-          <span>Call Now</span>
-        </a>
-        <a href={shopDirections} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark py-3 rounded font-body text-label-lg">
-          <span className="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
-          <span>Get Directions</span>
-        </a>
-      </div>
+      <MobileActionBar />
     </div>
   );
 }
