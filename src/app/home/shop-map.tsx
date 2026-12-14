@@ -4,7 +4,7 @@ import Script from "next/script";
 import { useEffect, useRef, useState } from "react";
 
 const leafletCdn = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist";
-const shopCoordinates: [number, number] = [34.9036533, -110.1811939];
+const shopCoordinates: [number, number] = [34.9037024, -110.1806242];
 
 type LeafletMap = {
   invalidateSize: () => void;
