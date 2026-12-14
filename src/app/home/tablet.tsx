@@ -1,0 +1,446 @@
+import Link from "next/link";
+import { ReviewsSection } from "./reviews";
+import { HomeImage, ShopMap, shopDirections } from "./shared";
+import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "./menu";
+
+export function TabletHome() {
+  return (
+    <div className="min-h-screen flex-col bg-surface text-on-surface font-body md:flex lg:hidden hidden" data-home-layout="tablet">
+      <HomeMenu className="sticky top-0 z-40 w-full" id="tablet-nav-drawer">
+        <div className="bg-surface-dark text-on-surface-dark border-b border-outline-dark px-6 py-2 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-4">
+            <span className="inline-flex items-center gap-2 font-body text-label-sm bg-accent text-on-accent px-2.5 py-0.5 rounded-sm">
+              <span className="inline-block w-2 h-2 rounded-full bg-on-accent" aria-hidden="true"></span>
+              <span>24/7 Emergency Roadside</span>
+            </span>
+            <span className="font-body text-body-sm text-on-dark-muted">Interstate-40, Exit#285 • Walk-In / FCFS</span>
+          </div>
+          <a href="tel:+19289850287" className="font-mono text-mono-md text-on-surface-dark tabular-nums">+1 (928) 985-0287</a>
+        </div>
+        <div className="bg-surface border-b border-outline px-6 py-3 flex items-center justify-between gap-4">
+          <a href="#top" className="flex items-center shrink-0">
+            <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-11 w-auto object-contain" />
+          </a>
+          <div className="flex items-center gap-3">
+            <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-4 py-2 rounded font-body text-label-md">
+              <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span>Call Now</span>
+            </a>
+            <HomeMenuToggle className="inline-flex items-center justify-center w-11 h-11 rounded border border-outline bg-surface text-on-surface hover:bg-surface-secondary transition-colors" />
+          </div>
+        </div>
+        <HomeMenuDrawer aria-label="Tablet navigation" className="bg-surface border-b border-outline px-6 py-4 grid-cols-3 gap-2">
+          <a href="#top" className="py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary">Home</a>
+          <a href="#tablet-services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Services</a>
+          <a href="#tablet-roadside" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Roadside Assistance</a>
+          <a href="#tablet-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</a>
+          <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" prefetch={false}>Our Team</Link>
+          <a href="#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</a>
+        </HomeMenuDrawer>
+      </HomeMenu>
+      <main className="flex-1">
+        <section className="relative bg-surface-dark text-on-surface-dark overflow-hidden border-b border-outline-dark">
+          <HomeImage src="/home/hero.webp" alt="American heavy-duty semi-truck inside a commercial truck repair bay" className="absolute inset-0 w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-surface-dark/80" aria-hidden="true"></div>
+          <div className="relative px-6 py-12 flex flex-col gap-6">
+            <div className="flex flex-col items-start gap-4">
+              <div className="flex flex-wrap items-center gap-2.5">
+                <span role="status" className="inline-flex items-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark px-3 py-1 rounded-sm">
+                  <span className="font-body text-label-sm uppercase tracking-wider">HEAVY-DUTY TRUCK &amp; TRAILER REPAIR</span>
+                </span>
+                <span className="inline-flex items-center gap-2 bg-accent text-on-accent px-3 py-1 rounded-sm">
+                  <span className="inline-block w-2 h-2 rounded-full bg-on-accent" aria-hidden="true"></span>
+                  <span className="font-body text-label-sm uppercase tracking-wider">24/7 Emergency Roadside</span>
+                </span>
+              </div>
+              <h1 className="font-headline text-headline-lg text-on-surface-dark uppercase tracking-tight text-balance">Keeping America&#39;s Trucks on the Road.</h1>
+              <p className="font-body text-body-md text-on-dark-muted max-w-prose text-pretty">Professional truck and trailer repair, tire services, oil &amp; preventative maintenance, and roadside assistance in Holbrook, Arizona. Conveniently located near Interstate-40, Exit#285.</p>
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 rounded font-body text-label-lg transition-colors">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Now</span>
+                </a>
+                <a href="#tablet-services" className="inline-flex items-center justify-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark hover:border-on-surface-dark px-6 py-3 rounded font-body text-label-lg transition-colors">
+                  <span>Explore Our Services</span>
+                </a>
+              </div>
+            </div>
+            <div className="bg-surface-dark-elevated border border-outline-dark rounded-md p-5 grid grid-cols-3 gap-4 items-center">
+              <div className="flex flex-col gap-1">
+                <span className="font-body text-label-sm bg-accent text-on-accent px-2 py-0.5 rounded-sm w-fit uppercase tracking-wider">Direct Dispatch</span>
+                <a href="tel:+19289850287" className="font-headline text-headline-sm text-on-surface-dark tabular-nums">+1 (928) 985-0287</a>
+              </div>
+              <div className="flex flex-col gap-0.5 border-l border-outline-dark pl-4">
+                <span className="font-body text-body-sm text-on-dark-muted">Facility Location</span>
+                <span className="font-body text-label-md text-on-surface-dark">1508 W Joy Nevin Ave, Holbrook, AZ 86025, United States</span>
+                <span className="font-mono text-body-sm text-on-dark-muted">Interstate-40, Exit#285</span>
+              </div>
+              <div className="flex flex-col gap-0.5 border-l border-outline-dark pl-4">
+                <span className="font-body text-body-sm text-on-dark-muted">Regular Shop Hours</span>
+                <span className="font-body text-label-md text-on-surface-dark">Mon–Sun: 8:00 AM–8:00 PM</span>
+                <span className="font-body text-body-sm text-on-dark-muted">Walk-In • FCFS</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="bg-surface-secondary border-b border-outline px-6 py-8">
+          <div className="grid grid-cols-2 gap-4 items-stretch">
+            <div className="bg-surface border border-outline rounded-md p-4 flex items-start gap-3 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">emergency</span>
+              <div className="flex flex-col gap-1">
+                <h2 className="font-body text-title-md text-on-surface">24/7 Emergency Assistance</h2>
+                <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 roadside breakdown dispatch.</p>
+              </div>
+            </div>
+            <div className="bg-surface border border-outline rounded-md p-4 flex items-start gap-3 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">signpost</span>
+              <div className="flex flex-col gap-1">
+                <h2 className="font-body text-title-md text-on-surface">Interstate-40, Exit#285</h2>
+                <p className="font-body text-body-sm text-on-surface-muted">Easy access off Interstate 40 in Holbrook, AZ.</p>
+              </div>
+            </div>
+            <div className="bg-surface border border-outline rounded-md p-4 flex items-start gap-3 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">build</span>
+              <div className="flex flex-col gap-1">
+                <h2 className="font-body text-title-md text-on-surface">Heavy-Duty Truck &amp; Trailer Repair</h2>
+                <p className="font-body text-body-sm text-on-surface-muted">Built for commercial semi-trucks and trailers.</p>
+              </div>
+            </div>
+            <div className="bg-surface border border-outline rounded-md p-4 flex items-start gap-3 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">calendar_month</span>
+              <div className="flex flex-col gap-1">
+                <h2 className="font-body text-title-md text-on-surface">Open 7 Days a Week</h2>
+                <p className="font-body text-body-sm text-on-surface-muted">Monday–Sunday, 8:00 AM–8:00 PM.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="tablet-about" className="bg-surface px-6 py-12">
+          <div className="grid grid-cols-2 gap-8 items-center">
+            <HomeImage src="/home/workshop.webp" alt="Diesel mechanic inspecting a commercial semi-truck inside a heavy-duty truck repair workshop" className="w-full h-72 object-cover rounded-md border border-outline" />
+            <div className="flex flex-col items-start gap-4">
+              <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">ABOUT HOLBROOK TRUCK REPAIR INC</span>
+              <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Your Trusted Truck Repair Shop in Holbrook, Arizona</h2>
+              <p className="font-body text-body-sm text-on-surface-muted text-pretty">Serving commercial truck drivers, owner-operators, and fleet managers traveling the Interstate 40 corridor, Holbrook Truck Repair Inc focuses on dependable mechanical repairs, preventative maintenance, tire service, and roadside support.</p>
+              <a href="#tablet-location-contact" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-5 py-2.5 rounded font-body text-label-md transition-colors">
+                <span>Learn More</span>
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <section id="tablet-services" className="bg-surface-secondary px-6 py-12 border-y border-outline flex flex-col gap-6">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="flex flex-col items-start gap-2">
+              <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">CORE REPAIR &amp; MAINTENANCE</span>
+              <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Five Core Services for Commercial Fleets &amp; Drivers</h2>
+            </div>
+            <a href="tel:+19289850287" className="inline-flex items-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-5 py-2.5 rounded font-body text-label-md shrink-0">
+              <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span>Call Shop: (928) 985-0287</span>
+            </a>
+          </div>
+          <div className="grid grid-cols-2 gap-5 items-stretch">
+            <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
+              <div>
+                <HomeImage src="/home/truck-repair.webp" alt="Commercial semi-truck and trailer inside heavy-duty repair bay" className="w-full h-44 object-cover border-b border-outline" />
+                <div className="p-5 flex flex-col gap-2">
+                  <h3 className="font-body text-title-lg text-on-surface">Major &amp; Minor Truck &amp; Trailer Repair</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">Comprehensive mechanical repairs for heavy-duty tractors and commercial trailers in our Holbrook repair bays.</p>
+                </div>
+              </div>
+              <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
+                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                  <span>Learn More</span>
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Now</span>
+                </a>
+              </div>
+            </article>
+            <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
+              <div>
+                <HomeImage src="/home/batteries.webp" alt="Heavy-duty commercial truck batteries and electrical components" className="w-full h-44 object-cover border-b border-outline" />
+                <div className="p-5 flex flex-col gap-2">
+                  <h3 className="font-body text-title-lg text-on-surface">Light Mechanical &amp; Batteries</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">Fast turnaround on light mechanical fixes, commercial battery replacements, starting and charging checks, and minor component swaps.</p>
+                </div>
+              </div>
+              <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
+                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                  <span>Learn More</span>
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Now</span>
+                </a>
+              </div>
+            </article>
+            <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
+              <div>
+                <HomeImage src="/home/roadside.webp" alt="Mobile roadside service truck assisting a semi-truck on Interstate 40" className="w-full h-44 object-cover border-b border-outline" />
+                <div className="p-5 flex flex-col gap-2">
+                  <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers along I-40 and surrounding Holbrook routes.</p>
+                </div>
+              </div>
+              <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
+                <a href="#tablet-roadside" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                  <span>Learn More</span>
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Now</span>
+                </a>
+              </div>
+            </article>
+            <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
+              <div>
+                <HomeImage src="/home/maintenance.webp" alt="Commercial truck oil change and preventative maintenance service" className="w-full h-44 object-cover border-b border-outline" />
+                <div className="p-5 flex flex-col gap-2">
+                  <h3 className="font-body text-title-lg text-on-surface">Commercial Truck Oil &amp; PM Services</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">Routine oil changes, filter replacements, fluid checks, and preventative maintenance to avoid costly downtime.</p>
+                </div>
+              </div>
+              <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">
+                <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                  <span>Learn More</span>
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Now</span>
+                </a>
+              </div>
+            </article>
+            <article className="col-span-2 bg-surface border border-outline rounded-md overflow-hidden grid grid-cols-2 hover:border-primary">
+              <HomeImage src="/home/tires.webp" alt="New and used commercial semi-truck tires stacked in service bay" className="w-full h-full min-h-[200px] object-cover border-r border-outline" />
+              <div className="p-5 flex flex-col justify-between gap-4">
+                <div className="flex flex-col gap-2">
+                  <h3 className="font-body text-title-lg text-on-surface">New &amp; Used Tires</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">Commercial steer, drive, and trailer tire options — new and used inventory — with mounting and tire service.</p>
+                </div>
+                <div className="pt-3 flex items-center justify-between border-t border-outline">
+                  <a href="#tablet-location-contact" className="inline-flex items-center gap-1 font-body text-label-md text-primary">
+                    <span>Learn More</span>
+                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                  <a href="tel:+19289850287" className="inline-flex items-center gap-1 font-body text-label-sm text-on-surface-muted">
+                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                    <span>Call Now</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="tablet-roadside" className="bg-surface-dark text-on-surface-dark px-6 py-12 border-b border-outline-dark">
+          <div className="grid grid-cols-2 gap-8 items-center">
+            <div className="flex flex-col items-start gap-4">
+              <span className="inline-flex items-center gap-2 bg-accent text-on-accent px-3 py-1 rounded-sm">
+                <span className="inline-block w-2 h-2 rounded-full bg-on-accent" aria-hidden="true"></span>
+                <span className="font-body text-label-sm uppercase tracking-wider">24/7 EMERGENCY ROADSIDE DISPATCH</span>
+              </span>
+              <h2 className="font-headline text-headline-md text-on-surface-dark uppercase tracking-tight">Broken Down on I-40? We&#39;re Here to Help.</h2>
+              <p className="font-body text-body-sm text-on-dark-muted text-pretty">If your semi-truck or trailer is sidelined near Holbrook or Interstate-40, Exit#285, call our dispatch line directly with your highway direction and mile marker.</p>
+              <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 rounded font-body text-label-lg transition-colors">
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span className="tabular-nums">Call +1 (928) 985-0287</span>
+              </a>
+            </div>
+            <HomeImage src="/home/roadside.webp" alt="Mobile diesel service truck parked beside a stranded semi-truck in the Arizona high desert" className="w-full h-64 object-cover rounded-md border border-outline-dark" />
+          </div>
+        </section>
+        <section className="bg-surface px-6 py-12 flex flex-col gap-6">
+          <div className="flex flex-col items-start gap-2">
+            <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">WHY DRIVERS CHOOSE US</span>
+            <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Built Around Commercial Drivers &amp; Fleet Operations</h2>
+          </div>
+          <div className="grid grid-cols-2 gap-4 items-stretch">
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">local_shipping</span>
+              <h3 className="font-body text-title-md text-on-surface">Commercial Truck Repair</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">Dedicated to Class 8 tractors, heavy-duty rigs, and commercial fleet vehicles.</p>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">add_road</span>
+              <h3 className="font-body text-title-md text-on-surface">Convenient Highway Location</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">Located right off Interstate-40, Exit#285 in Holbrook, Arizona.</p>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">rv_hookup</span>
+              <h3 className="font-body text-title-md text-on-surface">Truck &amp; Trailer Service</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">Mechanical, tire, and PM support for both tractors and commercial trailers.</p>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">garage</span>
+              <h3 className="font-body text-title-md text-on-surface">Driver-Focused Facilities</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">Spacious repair bays and driver-friendly yard access while your rig is serviced.</p>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">support_agent</span>
+              <h3 className="font-body text-title-md text-on-surface">Emergency Roadside Support</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">24/7 emergency roadside phone line for breakdowns along the I-40 corridor.</p>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-5 flex flex-col gap-2 h-full">
+              <span className="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">forum</span>
+              <h3 className="font-body text-title-md text-on-surface">Clear Communication</h3>
+              <p className="font-body text-body-sm text-on-surface-muted">Straightforward updates from our shop floor so drivers and dispatchers know what to expect.</p>
+            </div>
+          </div>
+        </section>
+        <section className="bg-surface-secondary px-6 py-12 border-y border-outline">
+          <div className="grid grid-cols-2 gap-8 items-center">
+            <HomeImage src="/home/yard.webp" alt="Commercial truck repair bays and a parking yard in the Arizona high desert" className="w-full h-72 object-cover rounded-md border border-outline" />
+            <div className="flex flex-col gap-4">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">FACILITIES &amp; DRIVER AMENITIES</span>
+              </div>
+              <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Built for Big Rigs &amp; Long-Haul Drivers</h2>
+              <ul className="grid grid-cols-2 gap-3">
+                <li className="bg-surface border border-outline rounded-md p-3 flex items-center gap-2 text-body-sm text-on-surface">
+                  <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">warehouse</span>
+                  <span>Heavy-Duty Repair Bays</span>
+                </li>
+                <li className="bg-surface border border-outline rounded-md p-3 flex items-center gap-2 text-body-sm text-on-surface">
+                  <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">local_parking</span>
+                  <span>Truck Parking</span>
+                </li>
+                <li className="bg-surface border border-outline rounded-md p-3 flex items-center gap-2 text-body-sm text-on-surface">
+                  <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">wc</span>
+                  <span>Driver Restrooms</span>
+                </li>
+                <li className="bg-surface border border-outline rounded-md p-3 flex items-center gap-2 text-body-sm text-on-surface">
+                  <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">shower</span>
+                  <span>Shower Facilities</span>
+                </li>
+                <li className="col-span-2 bg-surface border border-outline rounded-md p-3 flex items-center gap-2 text-body-sm text-on-surface">
+                  <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">hotel</span>
+                  <span>24/7 Driver Lounge &amp; Overnight Accommodations</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <ReviewsSection variant="tablet" />
+        <section id="tablet-location-contact" className="bg-surface-secondary px-6 py-12 border-t border-outline">
+          <div className="grid grid-cols-2 gap-6 items-stretch">
+            <div className="bg-surface border border-outline rounded-md p-6 flex flex-col justify-between gap-5">
+              <div className="flex flex-col gap-3">
+                <span className="inline-flex items-center self-start font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">LOCATION &amp; HOURS</span>
+                <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Find Us Near Interstate-40, Exit#285</h2>
+                <dl className="flex flex-col gap-3 text-body-sm">
+                  <div>
+                    <dt className="font-body text-label-sm text-on-surface-muted">Address &amp; Highway Access</dt>
+                    <dd className="text-on-surface">1508 W Joy Nevin Ave, Holbrook, AZ 86025, United States</dd>
+                    <dd className="font-mono text-primary">Interstate-40, Exit#285</dd>
+                  </div>
+                  <div>
+                    <dt className="font-body text-label-sm text-on-surface-muted">Regular Shop Hours &amp; Walk-In Policy</dt>
+                    <dd className="text-on-surface">Monday–Sunday, 8:00 AM–8:00 PM</dd>
+                    <dd className="text-on-surface font-medium">Walk-In Only • First Come, First Served (FCFS)</dd>
+                    <dd className="text-on-surface-muted">24/7 Emergency Roadside Assistance</dd>
+                  </div>
+                  <div>
+                    <dt className="font-body text-label-sm text-on-surface-muted">Phone</dt>
+                    <dd className="flex flex-col gap-0.5">
+                      <a href="tel:+19289850287" className="font-mono text-on-surface hover:text-primary tabular-nums">+1 (928) 985-0287</a>
+                      <a href="tel:+19289850283" className="font-mono text-on-surface hover:text-primary tabular-nums">+1 (928) 985-0283</a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-body text-label-sm text-on-surface-muted">Email</dt>
+                    <dd className="flex flex-col gap-0.5">
+                      <a href="mailto:service@holbrooktruckrepair.com" className="break-all text-on-surface hover:text-primary">service@holbrooktruckrepair.com</a>
+                      <a href="mailto:petemander@holbrooktruckrepair.com" className="break-all text-on-surface hover:text-primary">petemander@holbrooktruckrepair.com</a>
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <a href="tel:+19289850287" className="inline-flex items-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-5 py-2.5 rounded font-body text-label-md">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call the Shop</span>
+                </a>
+                <a href={shopDirections} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-5 py-2.5 rounded font-body text-label-md">
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                  <span>Get Directions</span>
+                </a>
+              </div>
+            </div>
+            <ShopMap className="min-h-[360px]" />
+          </div>
+        </section>
+        <section className="bg-surface px-6 py-10 border-t border-outline flex flex-col gap-5">
+          <div className="flex flex-col gap-1">
+            <span className="inline-flex items-center self-start font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">PAYMENT OPTIONS</span>
+            <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Accepted Payment Methods</h2>
+            <p className="font-body text-body-sm text-on-surface-muted">For your convenience, we accept major credit cards, EFS, Fleet One, COMchecks, Zelle, and cash.</p>
+          </div>
+          <div className="grid grid-cols-3 gap-4">
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">credit_card</span>
+              <span className="font-body text-label-md text-on-surface">Major Credit Cards</span>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">local_shipping</span>
+              <span className="font-body text-label-md text-on-surface">EFS</span>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">credit_score</span>
+              <span className="font-body text-label-md text-on-surface">Fleet One</span>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">receipt_long</span>
+              <span className="font-body text-label-md text-on-surface">COMchecks</span>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">send_to_mobile</span>
+              <span className="font-body text-label-md text-on-surface">Zelle</span>
+            </div>
+            <div className="bg-surface-secondary border border-outline rounded-md p-4 flex flex-col items-center justify-center text-center gap-1.5">
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">payments</span>
+              <span className="font-body text-label-md text-on-surface">Cash</span>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer className="bg-surface-dark text-on-surface-dark border-t border-outline-dark px-6 pt-10 pb-8 flex flex-col gap-5">
+        <div className="grid grid-cols-3 gap-6 pb-6 border-b border-outline-dark">
+          <div className="flex flex-col gap-3">
+            <div className="bg-surface rounded-sm p-2 inline-flex w-fit">
+              <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-9 w-auto object-contain" />
+            </div>
+            <p className="font-body text-body-sm text-on-dark-muted">1508 W Joy Nevin Ave Holbrook, AZ 86025 United States • Interstate-40, Exit#285</p>
+          </div>
+          <div className="flex flex-col gap-2 text-body-sm text-on-dark-muted">
+            <span className="font-body text-label-md text-on-surface-dark uppercase">Quick Links</span>
+            <a href="#top">Home</a>
+            <a href="#tablet-services">Services</a>
+            <a href="#tablet-roadside">Roadside Assistance</a>
+            <a href="#tablet-about">About Us</a>
+            <Link href="/our-team" prefetch={false}>Our Team</Link>
+            <a href="#tablet-location-contact">Contact</a>
+          </div>
+          <div className="flex flex-col gap-2 text-body-sm text-on-dark-muted">
+            <span className="font-body text-label-md text-on-surface-dark uppercase">Shop &amp; Dispatch</span>
+            <a href="tel:+19289850287" className="font-mono text-on-surface-dark tabular-nums">+1 (928) 985-0287</a>
+            <a href="tel:+19289850283" className="font-mono text-on-surface-dark tabular-nums">+1 (928) 985-0283</a>
+            <a href="mailto:service@holbrooktruckrepair.com" className="break-all hover:text-on-surface-dark">service@holbrooktruckrepair.com</a>
+            <a href="mailto:petemander@holbrooktruckrepair.com" className="break-all hover:text-on-surface-dark">petemander@holbrooktruckrepair.com</a>
+            <span>Walk-In Service (FCFS)</span>
+          </div>
+        </div>
+        <div className="border-b border-outline-dark pb-4 text-body-sm text-on-dark-muted flex flex-wrap items-center justify-between gap-2">
+          <span className="font-body text-label-sm text-on-surface-dark uppercase">Accepted Payment Methods</span>
+          <span>Major Credit Cards • EFS • Fleet One • COMchecks • Zelle • Cash</span>
+        </div>
+        <div className="text-body-sm text-on-dark-muted">© 2026 Holbrook Truck Repair Inc.</div>
+      </footer>
+    </div>
+  );
+}
