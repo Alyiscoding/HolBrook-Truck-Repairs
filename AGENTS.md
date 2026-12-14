@@ -15,3 +15,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Frontend development
+
+- Use shadcn/ui when a feature needs a UI component library. Reuse existing components and styles where they meet the feature's needs.
+- Build new screens mobile-first from the mobile, tablet, and desktop design variants. Check the smallest supported phone width and the `sm`, `md`, `lg`, `xl`, and `2xl` layouts, including live resizing between breakpoints. Verify that content stays readable and interactive controls stay usable without unintended overflow or clipping.

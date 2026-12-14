@@ -1,26 +1,62 @@
-@import "tailwindcss";
-
-@theme {
-  --color-signal: #ffbf47;
-  --font-sans: Arial, Helvetica, sans-serif;
-}
+@import "./home/design-tokens.css";
 
 body {
-  background-color: #141615;
-  background-image: radial-gradient(ellipse at 90% 60%, #302a20, transparent 65%);
-  color: #fbf8f1;
-  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
 }
 
-.brand-mark {
-  width: 2.125rem;
-  height: 1.25rem;
-  flex: none;
-  background: repeating-linear-gradient(
-    120deg,
-    var(--color-signal) 0 5px,
-    transparent 5px 9px
-  );
+[data-home-layout] section[id] {
+  scroll-margin-top: 7.5rem;
+}
+
+[data-home-layout="mobile"] section[id] {
+  scroll-margin-top: 8rem;
+}
+
+.desktop-container {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+.desktop-hero-overlay {
+  background: linear-gradient(90deg, rgb(11 22 48 / 94%) 0%, rgb(11 22 48 / 62%) 58%, rgb(11 22 48 / 25%) 100%);
+}
+
+@media (min-width: 96rem) {
+  .desktop-container {
+    max-width: clamp(1280px, 85vw, 1920px);
+    padding-inline: clamp(2rem, 2.5vw, 4rem);
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.text-title-md {
+  font-size: var(--text-title-md);
+}
+
+.material-symbols-outlined.text-title-lg {
+  font-size: var(--text-title-lg);
+}
+
+.material-symbols-outlined.text-headline-sm {
+  font-size: var(--text-headline-sm);
+}
+
+.icon-filled {
+  font-variation-settings: "FILL" 1;
 }
 
 /* Netlify injects this iframe into public deployments. */
