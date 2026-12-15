@@ -4,7 +4,7 @@ import { HomeImage } from "../home/shared";
 import { MobileDispatchStrip } from "../home/mobile-chrome";
 import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "../home/menu";
 
-export function ServicesHeader({ roadside = false }: { roadside?: boolean }) {
+export function ServicesHeader({ current = "services" }: { current?: "services" | "roadside" | "about" }) {
   return (
     <>
       <header className="sticky top-0 z-40 w-full hidden lg:block">
@@ -39,13 +39,13 @@ export function ServicesHeader({ roadside = false }: { roadside?: boolean }) {
               <Link href="/" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>Home</span>
               </Link>
-              <Link href="/services" className={roadside ? "font-body text-label-lg text-on-surface-muted hover:text-primary" : "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5"}>
+              <Link href="/services" className={current !== "services" ? "font-body text-label-lg text-on-surface-muted hover:text-primary" : "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5"}>
                 <span>Services</span>
               </Link>
-              <Link href={serviceLinks["service-roadside"]} aria-current={roadside ? "page" : undefined} className={roadside ? "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5" : "font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change"}>
+              <Link href={serviceLinks["service-roadside"]} aria-current={current === "roadside" ? "page" : undefined} className={current === "roadside" ? "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5" : "font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change"}>
                 <span>Roadside Assistance</span>
               </Link>
-              <Link href="/#desktop-about" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              <Link href="/about-us" aria-current={current === "about" ? "page" : undefined} className={current === "about" ? "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5" : "font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change"}>
                 <span>About Us</span>
               </Link>
               <Link href="/our-team" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change" prefetch={false}>
@@ -87,9 +87,9 @@ export function ServicesHeader({ roadside = false }: { roadside?: boolean }) {
         </div>
         <HomeMenuDrawer aria-label="Tablet navigation" className="bg-surface border-b border-outline px-6 py-4 grid-cols-3 gap-2">
           <Link href="/" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Home</Link>
-          <Link href="/services" className={roadside ? "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" : "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary"}>Services</Link>
-          <Link href={serviceLinks["service-roadside"]} aria-current={roadside ? "page" : undefined} className={roadside ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>Roadside Assistance</Link>
-          <Link href="/#tablet-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</Link>
+          <Link href="/services" className={current !== "services" ? "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" : "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary"}>Services</Link>
+          <Link href={serviceLinks["service-roadside"]} aria-current={current === "roadside" ? "page" : undefined} className={current === "roadside" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>Roadside Assistance</Link>
+          <Link href="/about-us" aria-current={current === "about" ? "page" : undefined} className={current === "about" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>About Us</Link>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" prefetch={false}>Our Team</Link>
           <Link href="/#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</Link>
         </HomeMenuDrawer>
@@ -104,9 +104,9 @@ export function ServicesHeader({ roadside = false }: { roadside?: boolean }) {
         </div>
         <HomeMenuDrawer aria-label="Mobile navigation" className="bg-surface border-b border-outline px-4 py-4 flex-col gap-2">
           <Link href="/" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Home</Link>
-          <Link href="/services" className={roadside ? "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" : "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary"}>Services</Link>
-          <Link href={serviceLinks["service-roadside"]} aria-current={roadside ? "page" : undefined} className={roadside ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>Roadside Assistance</Link>
-          <Link href="/#mobile-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">About Us</Link>
+          <Link href="/services" className={current !== "services" ? "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" : "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary"}>Services</Link>
+          <Link href={serviceLinks["service-roadside"]} aria-current={current === "roadside" ? "page" : undefined} className={current === "roadside" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>Roadside Assistance</Link>
+          <Link href="/about-us" aria-current={current === "about" ? "page" : undefined} className={current === "about" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>About Us</Link>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary" prefetch={false}>Our Team</Link>
           <Link href="/#mobile-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Contact</Link>
           <div className="pt-2 border-t border-outline mt-1 flex flex-col gap-1 text-body-sm text-on-surface-muted">
@@ -493,7 +493,7 @@ export function ServicesFooter() {
                 <Link href={serviceLinks["service-roadside"]} className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Roadside Assistance</Link>
               </li>
               <li>
-                <Link href="/#desktop-about" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">About Us</Link>
+                <Link href="/about-us" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">About Us</Link>
               </li>
               <li>
                 <Link href="/our-team" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark" prefetch={false}>Our Team</Link>
@@ -566,7 +566,7 @@ export function ServicesFooter() {
             <Link href="/">Home</Link>
             <Link href="/services">Services</Link>
             <Link href={serviceLinks["service-roadside"]}>Roadside Assistance</Link>
-            <Link href="/#tablet-about">About Us</Link>
+            <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <Link href="/#tablet-location-contact">Contact</Link>
           </div>
@@ -604,7 +604,7 @@ export function ServicesFooter() {
             <Link href="/">Home</Link>
             <Link href="/services">Services</Link>
             <Link href={serviceLinks["service-roadside"]}>Roadside</Link>
-            <Link href="/#mobile-about">About Us</Link>
+            <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <Link href="/#mobile-location-contact">Contact</Link>
           </div>

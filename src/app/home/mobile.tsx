@@ -20,7 +20,7 @@ export function MobileHome() {
           <a href="#top" className="py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary">Home</a>
           <Link href="/services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Services</Link>
           <Link href={serviceLinks["service-roadside"]} className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Roadside Assistance</Link>
-          <a href="#mobile-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">About Us</a>
+          <Link href="/about-us" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">About Us</Link>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary" prefetch={false}>Our Team</Link>
           <a href="#mobile-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Contact</a>
           <div className="pt-2 border-t border-outline mt-1 flex flex-col gap-1 text-body-sm text-on-surface-muted">
@@ -86,10 +86,10 @@ export function MobileHome() {
             <span className="inline-flex items-center font-body text-label-md bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">ABOUT US</span>
             <h2 className="font-headline text-headline-lg-mobile text-on-surface uppercase tracking-tight">Your Trusted Truck Repair Shop in Holbrook, Arizona</h2>
             <p className="font-body text-body-md text-on-surface-muted text-pretty">Serving commercial truck drivers, owner-operators, and fleet managers along Interstate 40 with mechanical repairs, preventative maintenance, tires, and roadside support.</p>
-            <a href="#mobile-location-contact" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded font-body text-label-lg">
+            <Link href="/about-us" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded font-body text-label-lg">
               <span>Learn More</span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-            </a>
+            </Link>
           </div>
         </section>
         <section id="mobile-services" className="bg-surface-secondary border-y border-outline px-4 py-12 flex flex-col gap-6">
@@ -282,7 +282,7 @@ export function MobileHome() {
             <a href="#top">Home</a>
             <Link href="/services">Services</Link>
             <Link href={serviceLinks["service-roadside"]}>Roadside</Link>
-            <a href="#mobile-about">About Us</a>
+            <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <a href="#mobile-location-contact">Contact</a>
           </div>

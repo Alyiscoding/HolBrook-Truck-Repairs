@@ -44,9 +44,9 @@ export function DesktopHome() {
               <Link href={serviceLinks["service-roadside"]} className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>Roadside Assistance</span>
               </Link>
-              <a href="#desktop-about" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              <Link href="/about-us" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>About Us</span>
-              </a>
+              </Link>
               <Link href="/our-team" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change" prefetch={false}>
                 <span>Our Team</span>
               </Link>
@@ -152,10 +152,10 @@ export function DesktopHome() {
               <p className="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Serving commercial truck drivers, owner-operators, and fleet managers traveling the Interstate 40 corridor, Holbrook Truck Repair Inc focuses on dependable mechanical repairs, preventative maintenance, tire service, and roadside support.</p>
               <p className="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Whether you need major truck and trailer repair in our bays or battery, oil, and tire assistance to keep your load moving, our team works with clear communication and straightforward service.</p>
               <div className="pt-2">
-                <a href="#desktop-location-contact" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <Link href="/about-us" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-6 py-3 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -526,7 +526,7 @@ export function DesktopHome() {
                 <Link href={serviceLinks["service-roadside"]} className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Roadside Assistance</Link>
               </li>
               <li>
-                <a href="#desktop-about" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">About Us</a>
+                <Link href="/about-us" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">About Us</Link>
               </li>
               <li>
                 <Link href="/our-team" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark" prefetch={false}>Our Team</Link>
