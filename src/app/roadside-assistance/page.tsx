@@ -90,7 +90,7 @@ function RoadsideContent({ variant }: { variant: keyof typeof copy }) {
 export default function RoadsideAssistancePage() {
   return (
     <div id="top" className="flex min-h-screen flex-col bg-surface font-body text-on-surface">
-      <ServicesHeader roadside />
+      <ServicesHeader current="roadside" />
       <main className="flex-1">
         <section className="relative isolate overflow-hidden border-b border-outline-dark bg-surface-dark text-on-surface-dark">
           <Image src={servicePhotos["service-roadside"]} alt="" fill className="-z-20 object-cover object-center" sizes="100vw" loading="eager" fetchPriority="high" />

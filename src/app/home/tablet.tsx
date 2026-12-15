@@ -34,7 +34,7 @@ export function TabletHome() {
           <a href="#top" className="py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary">Home</a>
           <Link href="/services" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Services</Link>
           <Link href={serviceLinks["service-roadside"]} className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Roadside Assistance</Link>
-          <a href="#tablet-about" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</a>
+          <Link href="/about-us" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</Link>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" prefetch={false}>Our Team</Link>
           <a href="#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</a>
         </HomeMenuDrawer>
@@ -123,10 +123,10 @@ export function TabletHome() {
               <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">ABOUT HOLBROOK TRUCK REPAIR INC</span>
               <h2 className="font-headline text-headline-md text-on-surface uppercase tracking-tight">Your Trusted Truck Repair Shop in Holbrook, Arizona</h2>
               <p className="font-body text-body-sm text-on-surface-muted text-pretty">Serving commercial truck drivers, owner-operators, and fleet managers traveling the Interstate 40 corridor, Holbrook Truck Repair Inc focuses on dependable mechanical repairs, preventative maintenance, tire service, and roadside support.</p>
-              <a href="#tablet-location-contact" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-5 py-2.5 rounded font-body text-label-md transition-colors">
+              <Link href="/about-us" className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-steel-gray px-5 py-2.5 rounded font-body text-label-md transition-colors">
                 <span>Learn More</span>
                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -423,7 +423,7 @@ export function TabletHome() {
             <a href="#top">Home</a>
             <Link href="/services">Services</Link>
             <Link href={serviceLinks["service-roadside"]}>Roadside Assistance</Link>
-            <a href="#tablet-about">About Us</a>
+            <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
             <a href="#tablet-location-contact">Contact</a>
           </div>
