@@ -13,6 +13,15 @@ npm run dev
 
 Open `http://localhost:3000`. Before opening a pull request, run `npm run lint`, `npm run typecheck`, and `npm run build`.
 
+## Contact form email
+
+The Contact form sends service inquiries to `service@holbrooktruckrepair.com` through Resend. Verify a sending domain in [Resend](https://resend.com/docs/dashboard/domains/introduction), then create a sending API key and set:
+
+- `RESEND_API_KEY` to the sending API key.
+- `CONTACT_FROM_EMAIL` to a sender on the verified domain, such as `Holbrook Truck Repair <website@your-verified-domain.com>`.
+
+Use `.env.local` for local development. In Netlify, set both variables in the Functions scope for the deploy context that serves the site, then redeploy. [Netlify function environment variables](https://docs.netlify.com/build/functions/environment-variables/)
+
 ## Branches and deployment
 
 Use `main` for production and branch from `develop` when starting a module. Open a pull request back into `develop` for review, then merge reviewed changes into `main` when ready to release.

@@ -36,7 +36,7 @@ export function TabletHome() {
           <Link href={serviceLinks["service-roadside"]} className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Roadside Assistance</Link>
           <Link href="/about-us" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">About Us</Link>
           <Link href="/our-team" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary" prefetch={false}>Our Team</Link>
-          <a href="#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</a>
+          <Link href="/contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</Link>
         </HomeMenuDrawer>
       </HomeMenu>
       <main className="flex-1">
@@ -425,7 +425,7 @@ export function TabletHome() {
             <Link href={serviceLinks["service-roadside"]}>Roadside Assistance</Link>
             <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
-            <a href="#tablet-location-contact">Contact</a>
+            <Link href="/contact">Contact</Link>
           </div>
           <div className="flex flex-col gap-2 text-body-sm text-on-dark-muted">
             <span className="font-body text-label-md text-on-surface-dark uppercase">Shop &amp; Dispatch</span>

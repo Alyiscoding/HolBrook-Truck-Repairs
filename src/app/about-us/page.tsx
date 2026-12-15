@@ -115,8 +115,7 @@ export default function AboutUsPage() {
                 <a href={phone} className="inline-flex min-h-11 items-center justify-center gap-2 rounded bg-accent px-4 py-2 text-label-md text-on-accent hover:bg-accent-hover">
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span> Call Now
                 </a>
-                <Link href="/#tablet-location-contact" className={`inline-flex lg:hidden ${contactStyle}`}>Contact Us</Link>
-                <Link href="/#desktop-location-contact" className={`hidden lg:inline-flex ${contactStyle}`}>Contact Us</Link>
+                <Link href="/contact" className={`inline-flex ${contactStyle}`}>Contact Us</Link>
               </div>
             </div>
           </div>

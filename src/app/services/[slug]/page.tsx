@@ -130,8 +130,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               </div>
               <div className="grid gap-2 md:flex md:flex-wrap md:gap-3">
                 <a href={phone} className={callButton}><span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span> Call Now: (928) 985-0287</a>
-                <Link href="/#mobile-location-contact" className="inline-flex min-h-11 items-center justify-center rounded bg-surface-dark-elevated px-4 py-2.5 text-label-md text-on-surface-dark hover:bg-primary md:hidden">Request Service</Link>
-                <a href="#shop-hours" className="hidden min-h-11 items-center justify-center rounded bg-surface-dark-elevated px-4 py-2.5 text-label-md text-on-surface-dark hover:bg-primary md:inline-flex">Request Service</a>
+                <Link href="/contact#service-inquiry" className="inline-flex min-h-11 items-center justify-center rounded bg-surface-dark-elevated px-4 py-2.5 text-label-md text-on-surface-dark hover:bg-primary">Request Service</Link>
               </div>
             </div>
           </div>
