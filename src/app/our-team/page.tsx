@@ -1,7 +1,10 @@
 ﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import workshop from "../../../public/home/workshop.webp";
+import billyPhoto from "../../../public/client-photos/james-billy.webp";
+import krisePhoto from "../../../public/client-photos/krise.webp";
+import shopExterior from "../../../public/client-photos/shop-exterior.webp";
+import mannaPhoto from "../../../public/client-photos/varinder-manna.webp";
 import { MobileActionBar } from "../home/mobile-chrome";
 import { ServicesFooter, ServicesHeader } from "../services/sections";
 
@@ -17,9 +20,9 @@ const label = "text-label-md uppercase tracking-wider text-primary";
 const card = "overflow-hidden rounded-md border border-outline bg-surface";
 
 const technicians = [
-  { icon: "engineering", name: "James (Billy)", role: "Diesel Truck Technician", years: 3 },
-  { icon: "build", name: "Krise", role: "Computer Diagnostic Tech & Welding Tech", years: 5 },
-  { icon: "construction", name: "Varinder (Manna)", role: "Specialization in Trailer Repair and Welding Tech", years: 7 },
+  { photo: billyPhoto, name: "James (Billy)", role: "Diesel Truck Technician", years: 3 },
+  { photo: krisePhoto, name: "Krise", role: "Computer Diagnostic Tech & Welding Tech", years: 5 },
+  { photo: mannaPhoto, name: "Varinder (Manna)", role: "Specialization in Trailer Repair and Welding Tech", years: 7 },
 ];
 
 function ProfileIllustration({ icon, className }: { icon: string; className: string }) {
@@ -36,7 +39,7 @@ export default function OurTeamPage() {
       <ServicesHeader current="team" />
       <main className="flex-1">
         <section className="relative isolate overflow-hidden border-b border-outline-dark bg-surface-dark text-on-surface-dark">
-          <Image src={workshop} alt="" fill sizes="100vw" className="-z-20 object-cover" loading="eager" fetchPriority="high" />
+          <Image src={shopExterior} quality={90} alt="" fill sizes="100vw" className="-z-20 object-cover object-[center_71%]" loading="eager" fetchPriority="high" />
           <div className="absolute inset-0 -z-10 bg-surface-dark/80" />
           <div className={`${width} grid gap-3 py-10 md:py-12 lg:gap-4 lg:py-16`}>
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-body-sm text-on-dark-muted">
@@ -73,9 +76,15 @@ export default function OurTeamPage() {
               <h2 id="shop-team-heading" className={heading}>Our Mechanics &amp; Technicians</h2>
             </div>
             <ul className="grid gap-4 md:grid-cols-4 md:gap-6 lg:grid-cols-3">
-              {technicians.map(({ icon, name, role, years }) => (
+              {technicians.map(({ photo, name, role, years }) => (
                 <li key={name} className={`${card} md:max-lg:col-span-2 md:max-lg:last:col-start-2`}>
-                  <ProfileIllustration icon={icon} className="aspect-[4/3]" />
+                  <Image
+                    src={photo}
+                    alt={name}
+                    quality={90}
+                    sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1023px) 48vw, (max-width: 2259px) 32vw, 720px"
+                    className="aspect-[4/3] w-full border-b border-outline object-cover"
+                  />
                   <div className="grid gap-1 p-4 md:p-5">
                     <h3 className="text-title-md md:text-title-lg">{name}</h3>
                     <p className="text-label-md text-primary">{role}</p>

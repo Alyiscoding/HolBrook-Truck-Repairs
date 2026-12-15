@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from "next";
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import Link from "next/link";
+import roadsideMobile from "../../../public/client-photos/roadside-mobile.webp";
 import { MobileActionBar } from "../home/mobile-chrome";
 import { ShopMap } from "../home/shared";
 import copy from "../services/roadside-copy.json";
@@ -19,6 +20,22 @@ const heading = "font-headline text-headline-md uppercase tracking-tight lg:text
 const sectionPadding = "py-10 md:py-12 lg:py-section-lg";
 const capabilitiesIcons = ["tire_repair", "battery_charging_full", "build"];
 const readyIcons = ["compare_arrows", "signpost", "local_shipping", "report_problem"];
+const heroImageOptions = {
+  alt: "",
+  sizes: "100vw",
+  quality: 90,
+  loading: "eager",
+  fetchPriority: "high",
+} as const;
+const { props: { srcSet: roadsideDesktop } } = getImageProps({
+  ...heroImageOptions,
+  src: servicePhotos["service-roadside"],
+});
+const { props: roadsidePortrait } = getImageProps({
+  ...heroImageOptions,
+  src: roadsideMobile,
+  className: "absolute inset-0 h-full w-full object-cover object-[center_68%] md:object-[center_80%]",
+});
 
 function RoadsideContent({ variant }: { variant: keyof typeof copy }) {
   const details = copy[variant];
@@ -93,7 +110,10 @@ export default function RoadsideAssistancePage() {
       <ServicesHeader current="roadside" />
       <main className="flex-1">
         <section className="relative isolate overflow-hidden border-b border-outline-dark bg-surface-dark text-on-surface-dark">
-          <Image src={servicePhotos["service-roadside"]} alt="" fill className="-z-20 object-cover object-center" sizes="100vw" loading="eager" fetchPriority="high" />
+          <picture className="absolute inset-0 -z-20">
+            <source media="(min-width: 768px)" srcSet={roadsideDesktop} sizes="100vw" />
+            <img {...roadsidePortrait} alt="" />
+          </picture>
           <div className="absolute inset-0 -z-10 bg-surface-dark/85 md:bg-linear-to-r md:from-surface-dark md:via-surface-dark/90 md:to-surface-dark/45" />
           <div className={`${width} grid gap-4 py-10 md:gap-5 md:py-14 lg:py-20`}>
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-label-sm text-on-dark-muted lg:text-label-md">

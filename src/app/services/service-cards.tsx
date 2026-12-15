@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { serviceLinks, type ServiceId } from "./service-links";
-import { servicePhotos } from "./service-photos";
+import { servicePhotoPosition, servicePhotos } from "./service-photos";
 import services from "./services.json";
 
 const layouts = {
@@ -105,8 +105,9 @@ export function ServicesCards() {
                 src={servicePhotos[service.id as ServiceId]}
                 alt={service.imageAlt}
                 fill
+                quality={90}
                 sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1535px) 42vw, (max-width: 2258px) 36vw, 800px"
-                className="object-cover"
+                className={`object-cover ${servicePhotoPosition[service.id as ServiceId] ?? ""}`}
               />
             </div>
             <ServiceDetails service={service} variant="desktop" />

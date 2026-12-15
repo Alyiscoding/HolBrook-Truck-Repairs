@@ -1,4 +1,6 @@
 ﻿import type { Metadata } from "next";
+import Image from "next/image";
+import shopExterior from "../../../public/client-photos/shop-exterior.webp";
 import Link from "next/link";
 import { googleReviewsUrl } from "../home/google-reviews";
 import { MobileActionBar } from "../home/mobile-chrome";
@@ -61,7 +63,7 @@ export default function AboutUsPage() {
 
         <section className={`border-b border-outline ${sectionSpacing}`}>
           <div className={`${width} grid items-center gap-5 md:grid-cols-2 md:gap-8 lg:gap-10`}>
-            <HomeImage src="/home/workshop.webp" alt="Commercial truck in a heavy-duty repair workshop" className="h-52 w-full rounded-md border border-outline object-cover md:h-72 lg:h-96" />
+            <Image src={shopExterior} quality={90} alt="Holbrook Truck Repair service trucks and workshop bays" sizes="(max-width: 767px) 100vw, 50vw" className="h-52 w-full rounded-md border border-outline object-cover object-[center_68%] md:h-72 lg:h-96" />
             <div className="grid min-w-0 gap-4 lg:gap-5">
               <span className={`hidden md:inline-block ${tag}`}>Our Mission</span>
               <h2 className={heading}>Practical<span className="hidden md:inline">, Straightforward</span> Heavy-Duty Truck Care</h2>
@@ -85,7 +87,7 @@ export default function AboutUsPage() {
               <h2 className={heading}>Built for Big Rigs &amp; Long-Haul Drivers</h2>
               <p className="hidden text-body-sm text-on-surface-muted md:block lg:text-body-md">Designed with commercial rig access in mind right off Interstate-40, Exit#285.</p>
             </div>
-            <HomeImage src="/home/yard.webp" alt="Commercial truck facility with repair bays and truck parking" className="h-44 w-full rounded-md border border-outline object-cover md:col-start-2 md:row-span-2 md:row-start-1 md:h-72 lg:h-80" />
+            <HomeImage src="/home/yard.webp" alt="Commercial truck facility with repair bays and truck parking" className="h-44 w-full rounded-md border border-outline object-cover object-[32%_75%] md:col-start-2 md:row-span-2 md:row-start-1 md:h-72 lg:h-80" />
             <ul className="grid gap-2.5 md:grid-cols-2 md:self-start">
               {amenities.map(({ icon, name }) => (
                 <li key={name} className="flex min-h-11 min-w-0 items-center gap-3 rounded-md border border-outline bg-surface-secondary p-3 text-label-md md:last:col-span-2 lg:p-3.5">

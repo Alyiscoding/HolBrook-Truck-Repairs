@@ -63,9 +63,9 @@ export function DesktopHome() {
       </header>
       <main className="flex-1">
         <section className="relative bg-surface-dark text-on-surface-dark overflow-hidden">
-          <HomeImage src="/home/hero.webp" alt="American heavy-duty semi-truck inside a commercial truck repair bay" className="absolute inset-0 w-full h-full object-cover" />
+          <HomeImage src="/home/hero.webp" alt="Holbrook Truck Repair service trucks outside the shop" className="absolute inset-0 h-full w-full object-cover object-[center_62%]" />
           <div className="desktop-hero-overlay absolute inset-0" aria-hidden="true"></div>
-          <div className="relative desktop-container py-20 lg:py-24 2xl:py-32 grid grid-cols-12 gap-6 items-center">
+          <div className="relative desktop-container py-20 lg:py-24 2xl:py-32 2xl:min-h-[min(32vw,56rem)] grid grid-cols-12 gap-6 items-center">
             <div className="col-span-12 lg:col-span-8 flex flex-col items-start gap-5">
               <div className="flex flex-wrap items-center gap-3">
                 <span role="status" className="inline-flex items-center gap-2 bg-primary text-on-primary border border-outline-dark px-3 py-1 rounded-sm">
@@ -176,7 +176,7 @@ export function DesktopHome() {
             <div className="grid grid-cols-12 gap-6 items-stretch">
               <article className="col-span-6 bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-state-change h-full">
                 <div>
-                  <HomeImage src="/home/truck-repair.webp" alt="Commercial semi-truck and trailer inside heavy-duty repair bay" className="w-full h-56 2xl:h-64 object-cover border-b border-outline" />
+                  <HomeImage src="/home/truck-repair.webp" alt="Commercial tractor-trailer in the Holbrook service yard" className="w-full h-56 2xl:h-64 object-cover object-[85%_center] border-b border-outline" />
                   <header className="p-6 pb-2">
                     <h3 className="font-body text-title-lg text-on-surface">Major &amp; Minor Truck &amp; Trailer Repair</h3>
                   </header>
@@ -218,7 +218,7 @@ export function DesktopHome() {
               </article>
               <article className="col-span-4 bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-state-change h-full">
                 <div>
-                  <HomeImage src="/home/roadside.webp" alt="Mobile roadside service truck assisting a semi-truck on Interstate 40" className="w-full h-48 2xl:h-56 object-cover border-b border-outline" />
+                  <HomeImage src="/home/roadside.webp" alt="Holbrook roadside service pickup beside a semi-truck" className="w-full h-48 2xl:h-56 object-cover object-[64%_80%] border-b border-outline" />
                   <header className="p-6 pb-2">
                     <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
                   </header>
@@ -299,7 +299,7 @@ export function DesktopHome() {
               </div>
             </div>
             <div className="col-span-5">
-              <HomeImage src="/home/roadside.webp" alt="Mobile diesel service truck parked beside a stranded semi-truck in the Arizona high desert" className="w-full h-80 2xl:h-96 object-cover rounded-md border border-outline-dark" />
+              <HomeImage src="/home/roadside.webp" alt="Holbrook service pickup beside a semi-truck in the Arizona high desert" className="w-full h-80 2xl:h-96 object-cover object-[64%_80%] rounded-md border border-outline-dark" />
             </div>
           </div>
         </section>
@@ -346,7 +346,7 @@ export function DesktopHome() {
         <section className="bg-surface-secondary py-section-lg border-y border-outline">
           <div className="desktop-container grid grid-cols-12 gap-10 items-center">
             <div className="col-span-6">
-              <HomeImage src="/home/yard.webp" alt="Commercial truck repair bays and a parking yard in the Arizona high desert" className="w-full h-96 2xl:h-[30rem] object-cover rounded-md border border-outline" />
+              <HomeImage src="/home/yard.webp" alt="Commercial truck repair bays and a parking yard in the Arizona high desert" className="w-full h-96 2xl:h-[30rem] object-cover object-[32%_75%] rounded-md border border-outline" />
             </div>
             <div className="col-span-6 flex flex-col gap-5">
               <div className="flex flex-wrap items-center gap-3">
