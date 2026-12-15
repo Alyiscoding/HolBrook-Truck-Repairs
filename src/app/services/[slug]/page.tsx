@@ -7,7 +7,7 @@ import { shopDirections } from "../../home/shared";
 import detailCopy from "../detail-copy.json";
 import { ServicesFooter, ServicesHeader } from "../sections";
 import { serviceLinks, type ServiceId } from "../service-links";
-import { servicePhotos } from "../service-photos";
+import { servicePhotoPosition, servicePhotos } from "../service-photos";
 import services from "../services.json";
 
 type DetailId = keyof typeof detailCopy;
@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 <p className="max-w-prose text-body-md text-on-dark-muted md:text-body-sm lg:text-body-md"><DetailText id={id} field="intro" /></p>
               </div>
               <div className="relative h-48 overflow-hidden rounded-md border border-outline-dark md:col-start-2 md:row-span-2 md:row-start-1 md:h-56 lg:h-80">
-                <Image src={servicePhotos[id]} alt={service.imageAlt} fill sizes="(max-width: 767px) calc(100vw - 2rem), (min-width: 2259px) 860px, 40vw" className="object-cover" loading="eager" fetchPriority="high" />
+                <Image src={servicePhotos[id]} alt={service.imageAlt} fill quality={90} sizes="(max-width: 767px) calc(100vw - 2rem), (min-width: 2259px) 860px, 40vw" className={`object-cover ${servicePhotoPosition[id] ?? ""}`} loading="eager" fetchPriority="high" />
               </div>
               <div className="grid gap-2 md:flex md:flex-wrap md:gap-3">
                 <a href={phone} className={callButton}><span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span> Call Now: (928) 985-0287</a>

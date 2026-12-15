@@ -31,7 +31,7 @@ export function MobileHome() {
       </HomeMenu>
       <main className="flex-1">
         <section className="relative bg-surface-dark text-on-surface-dark overflow-hidden">
-          <HomeImage src="/home/hero.webp" alt="American heavy-duty semi-truck inside a commercial truck repair bay" className="absolute inset-0 w-full h-full object-cover object-[65%_center]" />
+          <HomeImage src="/home/hero-mobile.webp" alt="Holbrook Truck Repair pickup outside the shop" className="absolute inset-0 h-full w-full object-cover object-[47%_72%]" />
           <div className="absolute inset-0 bg-surface-dark/75" aria-hidden="true"></div>
           <div className="relative px-4 py-12 flex flex-col items-start gap-4">
             <span className="inline-flex items-center gap-2 bg-surface-dark-elevated text-on-surface-dark border border-outline-dark px-2.5 py-1 rounded-sm">
@@ -99,7 +99,7 @@ export function MobileHome() {
           </div>
           <div className="grid grid-cols-1 gap-4">
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
-              <HomeImage src="/home/truck-repair.webp" alt="Major and minor truck and trailer repair bay" className="w-full h-44 object-cover border-b border-outline" />
+              <HomeImage src="/home/truck-repair.webp" alt="Commercial tractor-trailer in the Holbrook service yard" className="w-full h-44 object-cover object-[85%_center] border-b border-outline" />
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Major &amp; Minor Truck &amp; Trailer Repair</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Comprehensive mechanical repairs for heavy-duty tractors and commercial trailers.</p>
@@ -121,7 +121,7 @@ export function MobileHome() {
               </div>
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden">
-              <HomeImage src="/home/roadside.webp" alt="Emergency roadside assistance truck on I-40" className="w-full h-44 object-cover border-b border-outline" />
+              <HomeImage src="/home/roadside.webp" alt="Holbrook roadside service pickup beside a semi-truck" className="w-full h-44 object-cover object-[64%_80%] border-b border-outline" />
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
                 <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers near Interstate-40, Exit#285.</p>
@@ -186,7 +186,7 @@ export function MobileHome() {
           <div className="border-t border-outline pt-6 flex flex-col gap-4">
             <span className="inline-flex items-center self-start font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">FACILITIES &amp; DRIVER AMENITIES</span>
             <h3 className="font-headline text-headline-sm text-on-surface uppercase">Built for Big Rigs &amp; Long-Haul Drivers</h3>
-            <HomeImage src="/home/yard.webp" alt="Heavy-duty truck repair bays and yard" className="w-full h-44 object-cover rounded-md border border-outline" />
+            <HomeImage src="/home/yard.webp" alt="Heavy-duty truck repair bays and yard" className="w-full h-44 object-cover object-[32%_75%] rounded-md border border-outline" />
             <ul className="grid grid-cols-1 gap-2.5">
               <li className="bg-surface-secondary border border-outline rounded-md p-3 flex items-center gap-3">
                 <span className="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">warehouse</span>

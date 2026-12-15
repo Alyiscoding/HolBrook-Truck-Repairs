@@ -41,7 +41,7 @@ export function TabletHome() {
       </HomeMenu>
       <main className="flex-1">
         <section className="relative bg-surface-dark text-on-surface-dark overflow-hidden border-b border-outline-dark">
-          <HomeImage src="/home/hero.webp" alt="American heavy-duty semi-truck inside a commercial truck repair bay" className="absolute inset-0 w-full h-full object-cover" />
+          <HomeImage src="/home/hero.webp" alt="Holbrook Truck Repair service trucks outside the shop" className="absolute inset-0 h-full w-full object-cover object-[center_62%]" />
           <div className="absolute inset-0 bg-surface-dark/80" aria-hidden="true"></div>
           <div className="relative px-6 py-12 flex flex-col gap-6">
             <div className="flex flex-col items-start gap-4">
@@ -144,7 +144,7 @@ export function TabletHome() {
           <div className="grid grid-cols-2 gap-5 items-stretch">
             <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
               <div>
-                <HomeImage src="/home/truck-repair.webp" alt="Commercial semi-truck and trailer inside heavy-duty repair bay" className="w-full h-44 object-cover border-b border-outline" />
+                <HomeImage src="/home/truck-repair.webp" alt="Commercial tractor-trailer in the Holbrook service yard" className="w-full h-44 object-cover object-[85%_center] border-b border-outline" />
                 <div className="p-5 flex flex-col gap-2">
                   <h3 className="font-body text-title-lg text-on-surface">Major &amp; Minor Truck &amp; Trailer Repair</h3>
                   <p className="font-body text-body-sm text-on-surface-muted">Comprehensive mechanical repairs for heavy-duty tractors and commercial trailers in our Holbrook repair bays.</p>
@@ -182,7 +182,7 @@ export function TabletHome() {
             </article>
             <article className="bg-surface border border-outline rounded-md overflow-hidden flex flex-col justify-between hover:border-primary h-full">
               <div>
-                <HomeImage src="/home/roadside.webp" alt="Mobile roadside service truck assisting a semi-truck on Interstate 40" className="w-full h-44 object-cover border-b border-outline" />
+                <HomeImage src="/home/roadside.webp" alt="Holbrook roadside service pickup beside a semi-truck" className="w-full h-44 object-cover object-[64%_80%] border-b border-outline" />
                 <div className="p-5 flex flex-col gap-2">
                   <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
                   <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers along I-40 and surrounding Holbrook routes.</p>
@@ -253,7 +253,7 @@ export function TabletHome() {
                 <span className="tabular-nums">Call +1 (928) 985-0287</span>
               </a>
             </div>
-            <HomeImage src="/home/roadside.webp" alt="Mobile diesel service truck parked beside a stranded semi-truck in the Arizona high desert" className="w-full h-64 object-cover rounded-md border border-outline-dark" />
+            <HomeImage src="/home/roadside.webp" alt="Holbrook service pickup beside a semi-truck in the Arizona high desert" className="w-full h-64 object-cover object-[64%_80%] rounded-md border border-outline-dark" />
           </div>
         </section>
         <section className="bg-surface px-6 py-12 flex flex-col gap-6">
@@ -296,7 +296,7 @@ export function TabletHome() {
         </section>
         <section className="bg-surface-secondary px-6 py-12 border-y border-outline">
           <div className="grid grid-cols-2 gap-8 items-center">
-            <HomeImage src="/home/yard.webp" alt="Commercial truck repair bays and a parking yard in the Arizona high desert" className="w-full h-72 object-cover rounded-md border border-outline" />
+            <HomeImage src="/home/yard.webp" alt="Commercial truck repair bays and a parking yard in the Arizona high desert" className="w-full h-72 object-cover object-[32%_75%] rounded-md border border-outline" />
             <div className="flex flex-col gap-4">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center font-body text-label-sm bg-accent-tint text-on-accent-tint px-3 py-1 rounded-sm uppercase tracking-wider">FACILITIES &amp; DRIVER AMENITIES</span>
