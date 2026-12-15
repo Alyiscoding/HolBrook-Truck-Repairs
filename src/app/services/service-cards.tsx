@@ -46,7 +46,7 @@ function ServiceDetails({ service, variant }: { service: Service; variant: Varia
   const titleSize = variant === "desktop" ? "text-headline-md" : variant === "tablet" ? "text-headline-sm" : "text-headline-lg-mobile";
   const detailHref = serviceLinks[service.id as ServiceId];
   const actionHref = details.actionHref === "#contact"
-    ? `/#${variant}-location-contact`
+    ? "/contact#service-inquiry"
     : detailHref;
 
   return (

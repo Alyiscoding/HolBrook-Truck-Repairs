@@ -4,7 +4,7 @@ import { HomeImage } from "../home/shared";
 import { MobileDispatchStrip } from "../home/mobile-chrome";
 import { HomeMenu, HomeMenuDrawer, HomeMenuToggle } from "../home/menu";
 
-export function ServicesHeader({ current = "services" }: { current?: "services" | "roadside" | "about" | "team" }) {
+export function ServicesHeader({ current = "services" }: { current?: "services" | "roadside" | "about" | "team" | "contact" }) {
   return (
     <>
       <header className="sticky top-0 z-40 w-full hidden lg:block">
@@ -51,7 +51,7 @@ export function ServicesHeader({ current = "services" }: { current?: "services" 
               <Link href="/our-team" aria-current={current === "team" ? "page" : undefined} className={current === "team" ? "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5" : "font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change"}>
                 <span>Our Team</span>
               </Link>
-              <Link href="/#desktop-location-contact" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              <Link href="/contact" aria-current={current === "contact" ? "page" : undefined} className={current === "contact" ? "font-body text-label-lg text-primary border-b-2 border-accent pb-0.5" : "font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change"}>
                 <span>Contact</span>
               </Link>
             </nav>
@@ -91,7 +91,7 @@ export function ServicesHeader({ current = "services" }: { current?: "services" 
           <Link href={serviceLinks["service-roadside"]} aria-current={current === "roadside" ? "page" : undefined} className={current === "roadside" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>Roadside Assistance</Link>
           <Link href="/about-us" aria-current={current === "about" ? "page" : undefined} className={current === "about" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>About Us</Link>
           <Link href="/our-team" aria-current={current === "team" ? "page" : undefined} className={current === "team" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>Our Team</Link>
-          <Link href="/#tablet-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary">Contact</Link>
+          <Link href="/contact" aria-current={current === "contact" ? "page" : undefined} className={current === "contact" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:text-primary"}>Contact</Link>
         </HomeMenuDrawer>
       </HomeMenu>
       <HomeMenu className="sticky top-0 z-40 w-full md:hidden" id="services-mobile-nav-drawer">
@@ -108,7 +108,7 @@ export function ServicesHeader({ current = "services" }: { current?: "services" 
           <Link href={serviceLinks["service-roadside"]} aria-current={current === "roadside" ? "page" : undefined} className={current === "roadside" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>Roadside Assistance</Link>
           <Link href="/about-us" aria-current={current === "about" ? "page" : undefined} className={current === "about" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>About Us</Link>
           <Link href="/our-team" aria-current={current === "team" ? "page" : undefined} className={current === "team" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>Our Team</Link>
-          <Link href="/#mobile-location-contact" className="py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary">Contact</Link>
+          <Link href="/contact" aria-current={current === "contact" ? "page" : undefined} className={current === "contact" ? "py-2.5 px-3 rounded-sm bg-surface-secondary font-body text-label-lg text-primary" : "py-2.5 px-3 rounded-sm font-body text-label-lg text-on-surface-muted hover:bg-surface-secondary"}>Contact</Link>
           <div className="pt-2 border-t border-outline mt-1 flex flex-col gap-1 text-body-sm text-on-surface-muted">
             <span>Shop Hours: Mon–Sun, 8:00 AM–8:00 PM</span>
             <span>1508 W Joy Nevin Ave Holbrook, AZ 86025 United States</span>
@@ -499,7 +499,7 @@ export function ServicesFooter() {
                 <Link href="/our-team" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark" prefetch={false}>Our Team</Link>
               </li>
               <li>
-                <Link href="/#desktop-location-contact" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Contact</Link>
+                <Link href="/contact" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Contact</Link>
               </li>
             </ul>
           </div>
@@ -568,7 +568,7 @@ export function ServicesFooter() {
             <Link href={serviceLinks["service-roadside"]}>Roadside Assistance</Link>
             <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
-            <Link href="/#tablet-location-contact">Contact</Link>
+            <Link href="/contact">Contact</Link>
           </div>
           <div className="flex flex-col gap-2 text-body-sm text-on-dark-muted">
             <span className="font-body text-label-md text-on-surface-dark uppercase">Shop &amp; Dispatch</span>
@@ -606,7 +606,7 @@ export function ServicesFooter() {
             <Link href={serviceLinks["service-roadside"]}>Roadside</Link>
             <Link href="/about-us">About Us</Link>
             <Link href="/our-team" prefetch={false}>Our Team</Link>
-            <Link href="/#mobile-location-contact">Contact</Link>
+            <Link href="/contact">Contact</Link>
           </div>
           <div className="flex flex-col gap-2">
             <span className="font-body text-label-md text-on-surface-dark uppercase">Core Services</span>

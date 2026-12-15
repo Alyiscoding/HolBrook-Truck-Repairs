@@ -50,9 +50,9 @@ export function DesktopHome() {
               <Link href="/our-team" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change" prefetch={false}>
                 <span>Our Team</span>
               </Link>
-              <a href="#desktop-location-contact" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+              <Link href="/contact" className="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
                 <span>Contact</span>
-              </a>
+              </Link>
             </nav>
             <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent hover:bg-accent-hover px-5 py-2.5 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
@@ -532,7 +532,7 @@ export function DesktopHome() {
                 <Link href="/our-team" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark" prefetch={false}>Our Team</Link>
               </li>
               <li>
-                <a href="#desktop-location-contact" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Contact</a>
+                <Link href="/contact" className="font-body text-body-sm text-on-dark-muted hover:text-on-surface-dark">Contact</Link>
               </li>
             </ul>
           </div>
