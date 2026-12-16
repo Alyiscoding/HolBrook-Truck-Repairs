@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
+import { WhatsAppLink } from "./social-links";
 
 export const metadata: Metadata = {
   title: "Holbrook Truck Repair Inc. | Heavy-Duty Truck & Trailer Repair",
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           precedence="fonts"
         />
         {children}
+        <WhatsAppLink className="fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 hidden size-14 rounded-full shadow-lg focus-visible:ring-2 focus-visible:ring-surface md:inline-flex lg:right-6 lg:bottom-6" />
       </body>
     </html>
   );

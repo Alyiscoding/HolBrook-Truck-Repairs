@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SocialLinks } from "../social-links";
 import { serviceLinks } from "../services/service-links";
 import { ReviewsSection } from "./reviews";
 import { HomeImage, ShopMap, shopDirections } from "./shared";
@@ -501,17 +502,7 @@ export function DesktopHome() {
               <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-10 w-auto object-contain" />
             </div>
             <p className="font-body text-body-sm text-on-dark-muted max-w-xs">Commercial semi-truck and trailer repair facility located near Interstate-40, Exit#285 in Holbrook, Arizona.</p>
-            <div className="flex items-center gap-3 pt-1">
-              <span aria-label="Facebook (Editable Link)" className="w-9 h-9 rounded-sm bg-surface-dark-elevated border border-outline-dark flex items-center justify-center text-on-dark-muted transition-colors">
-                <span className="font-body text-label-sm">FB</span>
-              </span>
-              <span aria-label="Instagram (Editable Link)" className="w-9 h-9 rounded-sm bg-surface-dark-elevated border border-outline-dark flex items-center justify-center text-on-dark-muted transition-colors">
-                <span className="font-body text-label-sm">IG</span>
-              </span>
-              <span aria-label="TikTok (Editable Link)" className="w-9 h-9 rounded-sm bg-surface-dark-elevated border border-outline-dark flex items-center justify-center text-on-dark-muted transition-colors">
-                <span className="font-body text-label-sm">TT</span>
-              </span>
-            </div>
+            <SocialLinks />
           </div>
           <div className="col-span-2 flex flex-col gap-3">
             <h3 className="font-body text-label-md text-on-surface-dark uppercase tracking-wider">Quick Links</h3>
