@@ -60,7 +60,7 @@ export default function ContactPage() {
             </div>
             <div className={`grid content-start gap-2 p-4 lg:p-5 ${panel}`}>
               <ChannelTitle icon="emergency" title="Emergency Assistance" />
-              <p className="text-body-sm text-on-surface-muted">Advertised 24/7. Call to confirm availability.</p>
+              <p className="text-body-sm text-on-surface-muted">Roadside assistance is available 24/7. Call for dispatch.</p>
               <a href={dispatch} className="inline-flex min-h-10 w-fit items-center justify-center rounded bg-accent px-3 py-2 text-label-md text-on-accent hover:bg-accent-hover">Call Dispatch</a>
             </div>
             <div className={`grid content-start gap-2 p-4 lg:p-5 ${panel}`}>
@@ -101,7 +101,7 @@ export default function ContactPage() {
                 <dl className="grid gap-3 text-body-sm">
                   <div><dt className="font-semibold">Regular Shop Hours</dt><dd>Monday–Sunday, 8:00 AM–8:00 PM</dd></div>
                   <div><dt className="font-semibold">Shop Policy</dt><dd>Walk-In Only • First Come, First Served (FCFS)</dd></div>
-                  <div><dt className="font-semibold">Emergency Roadside</dt><dd>Advertised 24/7</dd></div>
+                  <div><dt className="font-semibold">Emergency Roadside</dt><dd>Available 24/7</dd></div>
                 </dl>
                 <a href={shopDirections} target="_blank" rel="noopener noreferrer" className={directionsButton}>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">directions</span> Get Directions

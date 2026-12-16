@@ -91,7 +91,7 @@ export function TabletHome() {
               <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">emergency</span>
               <div className="flex flex-col gap-1">
                 <h2 className="font-body text-title-md text-on-surface">24/7 Emergency Assistance</h2>
-                <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 roadside breakdown dispatch.</p>
+                <p className="font-body text-body-sm text-on-surface-muted">Roadside assistance is available 24/7.</p>
               </div>
             </div>
             <div className="bg-surface border border-outline rounded-md p-4 flex items-start gap-3 h-full">
@@ -186,7 +186,7 @@ export function TabletHome() {
                 <HomeImage src="/home/roadside.webp" alt="Holbrook roadside service pickup beside a semi-truck" className="w-full h-44 object-cover object-[64%_80%] border-b border-outline" />
                 <div className="p-5 flex flex-col gap-2">
                   <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
-                  <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers along I-40 and surrounding Holbrook routes.</p>
+                  <p className="font-body text-body-sm text-on-surface-muted">Mobile dispatch is available 24/7 for stranded drivers along I-40 and surrounding Holbrook routes.</p>
                 </div>
               </div>
               <div className="px-5 pb-4 pt-3 flex items-center justify-between border-t border-outline">

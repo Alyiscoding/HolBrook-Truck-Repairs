@@ -97,8 +97,8 @@
     "phone": "tel:+19289850287",
     "imageAlt": "Holbrook service truck parked beside a semi-truck in Arizona",
     "desktop": {
-      "availability": "Advertised 24/7 Dispatch",
-      "description": "Advertised 24/7 roadside breakdown support for commercial trucks and trailers stranded along Interstate 40 near Exit 285 and surrounding Holbrook routes. Call directly to confirm availability and dispatch instructions.",
+      "availability": "Available 24/7",
+      "description": "Roadside assistance is available 24/7 for commercial trucks and trailers stranded along Interstate 40 near Exit 285 and surrounding Holbrook routes. Call directly for dispatch instructions.",
       "tasks": [
         "Roadside tire & wheel breakdown support",
         "Jump-starts & roadside battery replacement",
@@ -110,8 +110,8 @@
       "actionHref": "#roadside"
     },
     "tablet": {
-      "availability": "Advertised 24/7",
-      "description": "Advertised 24/7 roadside breakdown support along I-40 near Exit 285. Call directly to confirm availability and dispatch instructions.",
+      "availability": "Available 24/7",
+      "description": "Roadside assistance is available 24/7 along I-40 near Exit 285. Call directly for dispatch instructions.",
       "tasks": [
         "Roadside tire & wheel breakdown support",
         "Jump-starts & roadside battery replacement",
@@ -122,8 +122,8 @@
       "actionHref": "#roadside"
     },
     "mobile": {
-      "availability": "24/7 Dispatch",
-      "description": "Advertised 24/7 roadside breakdown support near I-40 Exit 285. Call directly for dispatch availability.",
+      "availability": "Available 24/7",
+      "description": "Roadside assistance is available 24/7 near I-40 Exit 285. Call directly for dispatch instructions.",
       "tasks": [
         "Roadside tire & wheel breakdown support",
         "Jump-starts & roadside battery service",

@@ -4,7 +4,7 @@ import Link from "next/link";
 import billyPhoto from "../../../public/client-photos/james-billy.webp";
 import krisePhoto from "../../../public/client-photos/krise.webp";
 import shopExterior from "../../../public/client-photos/shop-exterior.webp";
-import mannaPhoto from "../../../public/client-photos/varinder-manna.webp";
+import mannyPhoto from "../../../public/client-photos/varinder-manna.webp";
 import { MobileActionBar } from "../home/mobile-chrome";
 import { ServicesFooter, ServicesHeader } from "../services/sections";
 
@@ -20,9 +20,9 @@ const label = "text-label-md uppercase tracking-wider text-primary";
 const card = "overflow-hidden rounded-md border border-outline bg-surface";
 
 const technicians = [
-  { photo: billyPhoto, name: "James (Billy)", role: "Diesel Truck Technician", years: 3 },
-  { photo: krisePhoto, name: "Krise", role: "Computer Diagnostic Tech & Welding Tech", years: 5 },
-  { photo: mannaPhoto, name: "Varinder (Manna)", role: "Specialization in Trailer Repair and Welding Tech", years: 7 },
+  { photo: billyPhoto, name: "James (Billy)", role: "Diesel Truck Technician", years: 7 },
+  { photo: krisePhoto, name: "Krise", role: "Computer Diagnostic Tech & Welding Tech", years: 10 },
+  { photo: mannyPhoto, name: "Varinder (Manny)", role: "Specialization in Trailer Repair and Welding Tech", years: 12 },
 ];
 
 function ProfileIllustration({ icon, className }: { icon: string; className: string }) {
@@ -64,6 +64,7 @@ export default function OurTeamPage() {
               <ProfileIllustration icon="person" className="aspect-[4/3] lg:aspect-video" />
               <div className="p-4 md:p-5 md:text-center lg:p-6">
                 <h3 className="font-headline text-headline-sm uppercase">Jay Bal</h3>
+                <p className="mt-1 text-label-md text-primary">Shop Manager</p>
               </div>
             </article>
           </div>
