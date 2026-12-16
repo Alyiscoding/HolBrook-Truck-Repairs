@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SocialLinks } from "../social-links";
 import { serviceLinks } from "../services/service-links";
 import { ReviewsSection } from "./reviews";
 import { HomeImage, ShopMap } from "./shared";
@@ -269,6 +270,7 @@ export function MobileHome() {
             <HomeImage src="/home/logo.png" alt="Holbrook Truck Repair Inc" className="h-9 w-auto object-contain" />
           </div>
           <p className="font-body text-body-sm text-on-dark-muted">1508 W Joy Nevin Ave Holbrook, AZ 86025 United States • Interstate-40, Exit#285</p>
+          <SocialLinks />
           <div className="flex flex-col gap-1 text-body-sm">
             <a href="tel:+19289850287" className="font-mono text-on-surface-dark tabular-nums">+1 (928) 985-0287</a>
             <a href="tel:+19289850283" className="font-mono text-on-surface-dark tabular-nums">+1 (928) 985-0283</a>
