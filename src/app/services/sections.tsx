@@ -361,6 +361,9 @@ export function ServicesPayment() {
 }
 
 export function ServicesFaq() {
+  const tireQuestion = "Do you carry new and used tires?";
+  const tireAnswer = "Yes, we offer new and used tires. Call +1 (928) 985-0287 to check current stock for your steer, drive, or trailer tire size.";
+
   return (
     <>
       <section className="bg-surface-secondary py-section-lg border-b border-outline hidden lg:block">
@@ -383,14 +386,14 @@ export function ServicesFaq() {
                 <span>What are your regular shop hours vs. roadside hours?</span>
                 <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
               </summary>
-              <p className="font-body text-body-md text-on-surface-muted pt-3 mt-3 border-t border-outline">Regular shop hours are Monday through Sunday, 8:00 AM to 8:00 PM. Emergency roadside assistance is advertised as available 24/7 by calling +1 (928) 985-0287 or +1 (928) 985-0283.</p>
+              <p className="font-body text-body-md text-on-surface-muted pt-3 mt-3 border-t border-outline">Regular shop hours are Monday through Sunday, 8:00 AM to 8:00 PM. Emergency roadside assistance is available 24/7. Call +1 (928) 985-0287 or +1 (928) 985-0283 for dispatch.</p>
             </details>
             <details className="bg-surface border border-outline rounded-md p-5 group">
               <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-on-surface">
-                <span>Do you carry both new and used commercial truck tires?</span>
+                <span>{tireQuestion}</span>
                 <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
               </summary>
-              <p className="font-body text-body-md text-on-surface-muted pt-3 mt-3 border-t border-outline">Yes, we offer both new and used commercial tires. Because tire sizes and inventory vary daily, please call +1 (928) 985-0287 to confirm availability for your specific steer, drive, or trailer size.</p>
+              <p className="font-body text-body-md text-on-surface-muted pt-3 mt-3 border-t border-outline">{tireAnswer}</p>
             </details>
             <details className="bg-surface border border-outline rounded-md p-5 group">
               <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-on-surface">
@@ -420,7 +423,14 @@ export function ServicesFaq() {
               <span>What are your regular shop hours vs. roadside hours?</span>
               <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
             </summary>
-            <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">Regular shop hours are Monday through Sunday, 8:00 AM to 8:00 PM. Emergency roadside assistance is advertised as available 24/7 by calling +1 (928) 985-0287 or +1 (928) 985-0283.</p>
+            <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">Regular shop hours are Monday through Sunday, 8:00 AM to 8:00 PM. Emergency roadside assistance is available 24/7. Call +1 (928) 985-0287 or +1 (928) 985-0283 for dispatch.</p>
+          </details>
+          <details className="bg-surface border border-outline rounded-md p-4">
+            <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-on-surface">
+              <span>{tireQuestion}</span>
+              <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
+            </summary>
+            <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">{tireAnswer}</p>
           </details>
           <details className="bg-surface border border-outline rounded-md p-4">
             <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-body text-title-md text-on-surface">
@@ -445,14 +455,14 @@ export function ServicesFaq() {
             <span>What are your shop and roadside hours?</span>
             <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
           </summary>
-          <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">Shop hours are Monday–Sunday, 8:00 AM–8:00 PM. Emergency roadside assistance is advertised 24/7 by phone.</p>
+          <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">Shop hours are Monday–Sunday, 8:00 AM–8:00 PM. Emergency roadside assistance is available 24/7.</p>
         </details>
         <details className="bg-surface border border-outline rounded-md p-4">
           <summary className="flex items-center justify-between gap-3 cursor-pointer list-none font-body text-title-md text-on-surface">
-            <span>Do you stock new and used truck tires?</span>
+            <span>{tireQuestion}</span>
             <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">expand_more</span>
           </summary>
-          <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">Yes. Call +1 (928) 985-0287 to check current stock for your steer, drive, or trailer tire size.</p>
+          <p className="font-body text-body-sm text-on-surface-muted pt-3 mt-3 border-t border-outline">{tireAnswer}</p>
         </details>
       </section>
     </>

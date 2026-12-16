@@ -56,7 +56,7 @@ export function MobileHome() {
             <span className="material-symbols-outlined text-headline-sm text-steel-gray shrink-0" aria-hidden="true">emergency</span>
             <div>
               <h2 className="font-body text-title-md text-on-surface">24/7 Emergency Assistance</h2>
-              <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 roadside dispatch.</p>
+              <p className="font-body text-body-sm text-on-surface-muted">Roadside assistance is available 24/7.</p>
             </div>
           </div>
           <div className="bg-surface border border-outline rounded-md p-4 flex items-center gap-3">
@@ -125,7 +125,7 @@ export function MobileHome() {
               <HomeImage src="/home/roadside.webp" alt="Holbrook roadside service pickup beside a semi-truck" className="w-full h-44 object-cover object-[64%_80%] border-b border-outline" />
               <div className="p-5 flex flex-col gap-2">
                 <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
-                <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers near Interstate-40, Exit#285.</p>
+                <p className="font-body text-body-sm text-on-surface-muted">Mobile dispatch is available 24/7 for stranded drivers near Interstate-40, Exit#285.</p>
                 <Link href={serviceLinks["service-roadside"]} className="inline-flex items-center gap-1 font-body text-label-lg text-primary pt-1">
                   <span>Learn More</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>

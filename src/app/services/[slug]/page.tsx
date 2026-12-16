@@ -73,7 +73,7 @@ function ShopHours() {
         </div>
         <div>
           <dt className="text-label-md text-on-surface">Emergency Roadside</dt>
-          <dd>Advertised 24/7 by phone</dd>
+          <dd>Available 24/7</dd>
         </div>
         <div>
           <dt className="text-label-md text-on-surface">Direct Phone</dt>

@@ -121,7 +121,7 @@ export default function RoadsideAssistancePage() {
               <span aria-hidden="true">›</span>
               <span aria-current="page" className="text-on-surface-dark">Roadside Assistance</span>
             </nav>
-            <span className="w-fit rounded-sm bg-accent px-2.5 py-1 text-label-sm uppercase text-on-accent md:px-3 md:text-label-md">Advertised 24/7<span className="hidden md:inline"> Emergency</span> Dispatch</span>
+            <span className="w-fit rounded-sm bg-accent px-2.5 py-1 text-label-sm uppercase text-on-accent md:px-3 md:text-label-md">Available 24/7</span>
             <h1 className="max-w-3xl font-headline text-headline-lg-mobile uppercase tracking-tight md:text-display-lg-mobile lg:text-display-lg">{title}</h1>
             <p className="max-w-2xl text-body-sm text-on-dark-muted lg:text-body-md">
               <span className="md:hidden">{copy.mobile.intro}</span>

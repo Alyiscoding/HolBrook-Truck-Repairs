@@ -116,7 +116,7 @@ export function DesktopHome() {
               <span className="material-symbols-outlined text-headline-sm text-primary shrink-0" aria-hidden="true">emergency</span>
               <div className="flex flex-col gap-1">
                 <h2 className="font-body text-title-md text-on-surface">24/7 Emergency Assistance</h2>
-                <p className="font-body text-body-sm text-on-surface-muted">Advertised 24/7 roadside breakdown dispatch.</p>
+                <p className="font-body text-body-sm text-on-surface-muted">Roadside assistance is available 24/7.</p>
               </div>
             </div>
             <div className="bg-surface border border-outline rounded-md p-5 flex items-start gap-4 h-full">
@@ -224,7 +224,7 @@ export function DesktopHome() {
                     <h3 className="font-body text-title-lg text-on-surface">Emergency Roadside Assistance</h3>
                   </header>
                   <div className="px-6 pb-4">
-                    <p className="font-body text-body-md text-on-surface-muted">Advertised 24/7 mobile dispatch for stranded drivers along I-40 and surrounding Holbrook routes.</p>
+                    <p className="font-body text-body-md text-on-surface-muted">Mobile dispatch is available 24/7 for stranded drivers along I-40 and surrounding Holbrook routes.</p>
                   </div>
                 </div>
                 <footer className="px-6 pb-6 pt-2 flex items-center justify-between gap-4 border-t border-outline mt-2 pt-4">
