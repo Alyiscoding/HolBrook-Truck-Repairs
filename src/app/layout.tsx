@@ -25,7 +25,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           precedence="fonts"
         />
         {children}
-        <WhatsAppLink className="fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 hidden size-14 rounded-full shadow-lg focus-visible:ring-2 focus-visible:ring-surface md:inline-flex lg:right-6 lg:bottom-6" />
+        <WhatsAppLink className="fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[calc(6rem+env(safe-area-inset-bottom))] z-30 inline-flex size-[3.125rem] rounded-full focus-visible:ring-2 focus-visible:ring-surface md:bottom-[max(1rem,env(safe-area-inset-bottom))] lg:right-6 lg:bottom-6" />
       </body>
     </html>
   );

@@ -1,5 +1,4 @@
 import { shopDirections } from "./shared";
-import { WhatsAppLink } from "../social-links";
 
 export function MobileDispatchStrip() {
   return (
@@ -20,7 +19,7 @@ export function MobileDispatchStrip() {
 
 export function MobileActionBar() {
   return (
-    <div className="sticky bottom-0 z-50 grid shrink-0 grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)_2.75rem] gap-2 border-t border-outline-dark bg-surface-dark px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] sm:gap-3 md:hidden">
+    <div className="sticky bottom-0 z-50 grid shrink-0 grid-cols-2 gap-3 border-t border-outline-dark bg-surface-dark px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] md:hidden">
       <a href="tel:+19289850287" className="inline-flex items-center justify-center gap-2 bg-accent text-on-accent py-3 rounded font-body text-label-lg">
         <span className="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
         <span>Call Now</span>
@@ -29,7 +28,6 @@ export function MobileActionBar() {
         <span className="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
         <span>Get Directions</span>
       </a>
-      <WhatsAppLink className="inline-flex min-h-11 rounded" />
     </div>
   );
 }
