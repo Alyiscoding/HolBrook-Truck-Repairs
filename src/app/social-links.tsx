@@ -1,7 +1,7 @@
 const socialProfiles = [
   {
     name: "Facebook",
-    href: "",
+    href: "https://www.facebook.com/profile.php?id=61579156440738",
     icon: <path d="M14 22v-9h3l.5-3H14V8c0-1 .3-2 2-2h2V3.3c-.8-.2-1.7-.3-2.6-.3C12.7 3 11 4.6 11 7.6V10H8v3h3v9z" fill="currentColor" />,
   },
   {
