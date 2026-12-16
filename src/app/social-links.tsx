@@ -62,7 +62,7 @@ export function WhatsAppLink({ className }: { className: string }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
-      className={`items-center justify-center bg-[#137b48] text-white transition-colors hover:bg-[#0d6038] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${className}`}
+      className={`items-center justify-center bg-linear-to-tr from-[#1caa22] via-[#39d649] to-[#61ff77] text-white transition-[filter] hover:brightness-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${className}`}
     >
       <svg viewBox="0 0 24 24" className="size-6" fill="currentColor" aria-hidden="true">
         <path d="M12 2a9.9 9.9 0 0 0-8.6 14.8L2 22l5.3-1.4A9.9 9.9 0 1 0 12 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.1Zm4.5-6.1c-.2-.1-1.5-.8-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.2-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5L9.5 8c-.2-.4-.3-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2 0 1.2.9 2.4 1 2.5.1.2 1.7 2.7 4.2 3.7 1.9.8 2.5.6 3 .5.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.2Z" />
